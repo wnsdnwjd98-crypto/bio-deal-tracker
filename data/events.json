@@ -1,826 +1,846 @@
 [
-{
-"date": "2027-01-10",
-"kind": "PDUFA",
-"company": "Roche",
-"drug": "Enspryng (satralizumab)",
-"indication": "MOGAD",
-"detail": "sBLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e001"
-},
-{
-"date": "2027-01-11",
-"kind": "학회",
-"company": "J.P. Morgan Healthcare Conference",
-"drug": "",
-"indication": "",
-"detail": "샌프란시스코 · 1/11~14",
-"src": [
-{
-"t": "BioPharma Dive",
-"u": "https://www.biopharmadive.com/news/top-biotech-pharma-medical-conferences-2027/"
-},
-{
-"t": "Fierce Healthcare",
-"u": "https://www.fiercehealthcare.com/special-reports/healthcare-conferences-put-your-calendar-2026-2027"
-}
-],
-"chk": "v2",
-"id": "e002"
-},
-{
-"date": "2027-01-21",
-"kind": "PDUFA",
-"company": "Dyne",
-"drug": "zeleciment rostudirsen (DYNE-251)",
-"indication": "DMD exon 51",
-"detail": "우선심사",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e003"
-},
-{
-"date": "2027-01-21",
-"kind": "학회",
-"company": "ASCO GI",
-"drug": "",
-"indication": "",
-"detail": "샌프란시스코 · 1/21~23",
-"src": [
-{
-"t": "OncoDaily",
-"u": "https://oncodaily.com/calendar/month/2027-01/"
-}
-],
-"chk": "v1",
-"id": "e004"
-},
-{
-"date": "2027-01-28",
-"kind": "PDUFA",
-"company": "Insmed",
-"drug": "Arikayce",
-"indication": "MAC 폐질환(병용요법)",
-"detail": "sNDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e005"
-},
-{
-"date": "2027-01-29",
-"kind": "PDUFA",
-"company": "Praxis",
-"drug": "ulixacaltamide",
-"indication": "본태성 떨림",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e006"
-},
-{
-"date": "2027-01-30",
-"kind": "PDUFA",
-"company": "Pharming",
-"drug": "Joenja (leniolisib)",
-"indication": "APDS 4세+(13~27kg)",
-"detail": "sNDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e007"
-},
-{
-"date": "2027-02",
-"kind": "PDUFA",
-"company": "Regeneron",
-"drug": "Ordspono (odronextamab)",
-"indication": "재발·불응 DLBCL",
-"detail": "BLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e008"
-},
-{
-"date": "2027-02",
-"kind": "PDUFA",
-"company": "argenx",
-"drug": "Vyvgart (efgartigimod)",
-"indication": "소아 gMG",
-"detail": "sBLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e009"
-},
-{
-"date": "2027-02",
-"kind": "PDUFA",
-"company": "LEO Pharma",
-"drug": "dersimelagon",
-"indication": "EPP·XLP",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e010"
-},
-{
-"date": "2027-02-01",
-"kind": "PDUFA",
-"company": "Agios",
-"drug": "mitapivat",
-"indication": "겸상적혈구병",
-"detail": "sNDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e011"
-},
-{
-"date": "2027-02-02",
-"kind": "PDUFA",
-"company": "Gilead",
-"drug": "Yeztugo (lenacapavir)",
-"indication": "HIV PrEP 주 1회 경구",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e012"
-},
-{
-"date": "2027-02-04",
-"kind": "PDUFA",
-"company": "BridgeBio",
-"drug": "infigratinib",
-"indication": "소아 연골무형성증",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e013"
-},
-{
-"date": "2027-02-07",
-"kind": "PDUFA",
-"company": "Verastem",
-"drug": "avutometinib+defactinib",
-"indication": "KRAS 변이 재발 LGSOC",
-"detail": "sNDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e014"
-},
-{
-"date": "2027-02-09",
-"kind": "PDUFA",
-"company": "Roche",
-"drug": "Lunsumio Velo (mosunetuzumab)",
-"indication": "재발·불응 LBCL",
-"detail": "sBLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e015"
-},
-{
-"date": "2027-02-11",
-"kind": "학회",
-"company": "ASCO GU",
-"drug": "",
-"indication": "",
-"detail": "샌프란시스코 · 2/11~13",
-"src": [
-{
-"t": "ASCO Daily News",
-"u": "https://dailynews.ascopubs.org/do/planning-your-gu27-symposium-experience"
-},
-{
-"t": "BioSpace",
-"u": "https://www.biospace.com/events/2027-asco-genitourinary-gu-cancers-symposium-gu27"
-}
-],
-"chk": "v2",
-"id": "e016"
-},
-{
-"date": "2027-02-23",
-"kind": "PDUFA",
-"company": "Arcutis",
-"drug": "Zoryve (roflumilast)",
-"indication": "영아 아토피(3개월+)",
-"detail": "sNDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e017"
-},
-{
-"date": "2027-02-27",
-"kind": "PDUFA",
-"company": "Cullinan",
-"drug": "zipalertinib (CLN-081)",
-"indication": "EGFR ex20 NSCLC(백금 후)",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e018"
-},
-{
-"date": "2027-02-28",
-"kind": "PDUFA",
-"company": "Apnimed",
-"drug": "AD109",
-"indication": "성인 폐쇄성 수면무호흡",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e019"
-},
-{
-"date": "2027-02-28",
-"kind": "PDUFA",
-"company": "BioMarin",
-"drug": "Voxzogo (vosoritide)",
-"indication": "소아 연골무형성증 정식승인",
-"detail": "sNDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e020"
-},
-{
-"date": "2027-02-28",
-"kind": "PDUFA",
-"company": "Vertex",
-"drug": "povetacicept",
-"indication": "IgA 신병증",
-"detail": "BLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e021"
-},
-{
-"date": "2027-02-28",
-"kind": "PDUFA",
-"company": "Sarepta",
-"drug": "Amondys 45 / Vyondys 53",
-"indication": "DMD exon 45·53 정식승인",
-"detail": "",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e022"
-},
-{
-"date": "2027-02-28",
-"kind": "PDUFA",
-"company": "Palvella",
-"drug": "Qtorin (rapamycin)",
-"indication": "미세낭포성 림프관기형",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e023"
-},
-{
-"date": "2027-03",
-"kind": "데이터 발표",
-"company": "Annovis Bio",
-"drug": "buntanetap",
-"indication": "초기 알츠하이머",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e024"
-},
-{
-"date": "2027-03-03",
-"kind": "PDUFA",
-"company": "Exelixis",
-"drug": "zanzalintinib",
-"indication": "전이성 대장암(치료 후)",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e025"
-},
-{
-"date": "2027-03-10",
-"kind": "PDUFA",
-"company": "Intellia",
-"drug": "lonvoguran ziclumeran",
-"indication": "유전성 혈관부종",
-"detail": "BLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e026"
-},
-{
-"date": "2027-03-11",
-"kind": "PDUFA",
-"company": "BMS",
-"drug": "Reblozyl (luspatercept)",
-"indication": "골수섬유증 빈혈",
-"detail": "sBLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e027"
-},
-{
-"date": "2027-03-16",
-"kind": "PDUFA",
-"company": "Aquestive",
-"drug": "Anaphylm",
-"indication": "아나필락시스",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e028"
-},
-{
-"date": "2027-03-17",
-"kind": "PDUFA",
-"company": "Corcept",
-"drug": "relacorilant",
-"indication": "쿠싱증후군",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e029"
-},
-{
-"date": "2027-03-22",
-"kind": "PDUFA",
-"company": "Merck & Co",
-"drug": "Enflonsia (clesrovimab)",
-"indication": "고위험 소아 RSV 2시즌",
-"detail": "sBLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e030"
-},
-{
-"date": "2027-03-25",
-"kind": "PDUFA",
-"company": "Unicycive",
-"drug": "oxylanthanum carbonate",
-"indication": "투석 환자 고인산혈증",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e031"
-},
-{
-"date": "2027-03-31",
-"kind": "PDUFA",
-"company": "Atara",
-"drug": "Ebvallo (tabelecleucel)",
-"indication": "EBV+ PTLD",
-"detail": "BLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e032"
-},
-{
-"date": "2027-04-01",
-"kind": "PDUFA",
-"company": "Harmony",
-"drug": "pitolisant GR",
-"indication": "기면증",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e033"
-},
-{
-"date": "2027-04-02",
-"kind": "학회",
-"company": "AACR Annual Meeting",
-"drug": "",
-"indication": "",
-"detail": "올랜도 · 4/2~7",
-"src": [
-{
-"t": "AACR",
-"u": "https://www.aacr.org/?p=907992"
-}
-],
-"chk": "v1",
-"id": "e034"
-},
-{
-"date": "2027-04-14",
-"kind": "PDUFA",
-"company": "Inhibrx",
-"drug": "ozekibart",
-"indication": "연골육종",
-"detail": "BLA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e035"
-},
-{
-"date": "2027-04-22",
-"kind": "PDUFA",
-"company": "Merck & Co",
-"drug": "Idvynso (doravirine+islatravir)",
-"indication": "성인 HIV",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e036"
-},
-{
-"date": "2027-04-23",
-"kind": "PDUFA",
-"company": "Pharvaris",
-"drug": "deucrictibant",
-"indication": "HAE 발작",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e037"
-},
-{
-"date": "2027-04-28",
-"kind": "PDUFA",
-"company": "Immunome",
-"drug": "varegacestat",
-"indication": "데스모이드 종양",
-"detail": "NDA",
-"src": [
-{
-"t": "PDUFA Calendar(GitHub)",
-"u": "https://github.com/founden-bot/pdufa-calendar"
-}
-],
-"chk": "v1",
-"id": "e038"
-},
-{
-"date": "2027-05-01",
-"kind": "학회",
-"company": "AAN Annual Meeting",
-"drug": "",
-"indication": "",
-"detail": "워싱턴 D.C. · 5/1~5",
-"src": [
-{
-"t": "BioPharma Dive",
-"u": "https://www.biopharmadive.com/news/top-biotech-pharma-medical-conferences-2027/"
-}
-],
-"chk": "v1",
-"id": "e039"
-},
-{
-"date": "2027-09-17",
-"kind": "학회",
-"company": "ESMO Congress",
-"drug": "",
-"indication": "",
-"detail": "바르셀로나 · 9/17~21",
-"src": [
-{
-"t": "BioPharma Dive",
-"u": "https://www.biopharmadive.com/news/top-biotech-pharma-medical-conferences-2027/832075/"
-}
-],
-"chk": "v1",
-"id": "e040"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "NewAmsterdam",
-"drug": "obicetrapib",
-"indication": "ASCVD 결과시험(PREVAIL)",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e041"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "MoonLake",
-"drug": "sonelokimab",
-"indication": "건선성 관절염(IZAR-2)",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e042"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Olema",
-"drug": "palazestrant",
-"indication": "ER+/HER2- 전이성 유방암",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e043"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Lexicon",
-"drug": "sotagliflozin",
-"indication": "비후성 심근병증",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e044"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Exelixis",
-"drug": "zanzalintinib+nivolumab",
-"indication": "비투명세포 RCC",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e045"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Axsome",
-"drug": "solriamfetol",
-"indication": "폭식장애",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e046"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Pharvaris",
-"drug": "deucrictibant XR",
-"indication": "후천성 혈관부종",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e047"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Cartesian",
-"drug": "Descartes-08",
-"indication": "중증근무력증",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e048"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Annexon",
-"drug": "vonaprument",
-"indication": "지도모양 위축",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e049"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Vir",
-"drug": "elebsiran+tobevibart",
-"indication": "만성 D형 간염",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e050"
-},
-{
-"date": "2027-Q1",
-"kind": "데이터 발표",
-"company": "Atea",
-"drug": "bemnifosbuvir/ruzasvir",
-"indication": "만성 C형 간염(해외 3상)",
-"detail": "3상",
-"src": [
-{
-"t": "BiopharmaWatch",
-"u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
-}
-],
-"chk": "v1",
-"id": "e051"
-}
+ {
+  "date": "2027-01-10",
+  "kind": "PDUFA",
+  "company": "Roche",
+  "drug": "Enspryng (satralizumab)",
+  "indication": "MOGAD",
+  "detail": "sBLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e001"
+ },
+ {
+  "date": "2027-01-11",
+  "kind": "학회",
+  "company": "J.P. Morgan Healthcare Conference",
+  "drug": "",
+  "indication": "",
+  "detail": "샌프란시스코 · 1/11~14",
+  "src": [
+   {
+    "t": "BioPharma Dive",
+    "u": "https://www.biopharmadive.com/news/top-biotech-pharma-medical-conferences-2027/"
+   },
+   {
+    "t": "Fierce Healthcare",
+    "u": "https://www.fiercehealthcare.com/special-reports/healthcare-conferences-put-your-calendar-2026-2027"
+   }
+  ],
+  "chk": "v2",
+  "id": "e002"
+ },
+ {
+  "date": "2027-01-21",
+  "kind": "PDUFA",
+  "company": "Dyne",
+  "drug": "zeleciment rostudirsen (DYNE-251)",
+  "indication": "DMD exon 51",
+  "detail": "우선심사",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e003"
+ },
+ {
+  "date": "2027-01-21",
+  "kind": "학회",
+  "company": "ASCO GI",
+  "drug": "",
+  "indication": "",
+  "detail": "샌프란시스코 · 1/21~23",
+  "src": [
+   {
+    "t": "OncoDaily",
+    "u": "https://oncodaily.com/calendar/month/2027-01/"
+   }
+  ],
+  "chk": "v1",
+  "id": "e004"
+ },
+ {
+  "date": "2027-01-28",
+  "kind": "PDUFA",
+  "company": "Insmed",
+  "drug": "Arikayce",
+  "indication": "MAC 폐질환(병용요법)",
+  "detail": "sNDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e005"
+ },
+ {
+  "date": "2027-01-29",
+  "kind": "PDUFA",
+  "company": "Praxis",
+  "drug": "ulixacaltamide",
+  "indication": "본태성 떨림",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e006"
+ },
+ {
+  "date": "2027-01-30",
+  "kind": "PDUFA",
+  "company": "Pharming",
+  "drug": "Joenja (leniolisib)",
+  "indication": "APDS 4세+(13~27kg)",
+  "detail": "sNDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e007"
+ },
+ {
+  "date": "2027-02",
+  "kind": "PDUFA",
+  "company": "Regeneron",
+  "drug": "Ordspono (odronextamab)",
+  "indication": "재발·불응 DLBCL",
+  "detail": "BLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e008"
+ },
+ {
+  "date": "2027-02",
+  "kind": "PDUFA",
+  "company": "argenx",
+  "drug": "Vyvgart (efgartigimod)",
+  "indication": "소아 gMG",
+  "detail": "sBLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e009"
+ },
+ {
+  "date": "2027-02",
+  "kind": "PDUFA",
+  "company": "LEO Pharma",
+  "drug": "dersimelagon",
+  "indication": "EPP·XLP",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e010"
+ },
+ {
+  "date": "2027-02-01",
+  "kind": "PDUFA",
+  "company": "Agios",
+  "drug": "mitapivat",
+  "indication": "겸상적혈구병",
+  "detail": "sNDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e011"
+ },
+ {
+  "date": "2027-02-02",
+  "kind": "PDUFA",
+  "company": "Gilead",
+  "drug": "Yeztugo (lenacapavir)",
+  "indication": "HIV PrEP 주 1회 경구",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e012"
+ },
+ {
+  "date": "2027-02-04",
+  "kind": "PDUFA",
+  "company": "BridgeBio",
+  "drug": "infigratinib",
+  "indication": "소아 연골무형성증",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e013"
+ },
+ {
+  "date": "2027-02-07",
+  "kind": "PDUFA",
+  "company": "Verastem",
+  "drug": "avutometinib+defactinib",
+  "indication": "KRAS 변이 재발 LGSOC",
+  "detail": "sNDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e014"
+ },
+ {
+  "date": "2027-02-09",
+  "kind": "PDUFA",
+  "company": "Roche",
+  "drug": "Lunsumio Velo (mosunetuzumab)",
+  "indication": "재발·불응 LBCL",
+  "detail": "sBLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e015"
+ },
+ {
+  "date": "2027-02-11",
+  "kind": "학회",
+  "company": "ASCO GU",
+  "drug": "",
+  "indication": "",
+  "detail": "샌프란시스코 · 2/11~13",
+  "src": [
+   {
+    "t": "ASCO Daily News",
+    "u": "https://dailynews.ascopubs.org/do/planning-your-gu27-symposium-experience"
+   },
+   {
+    "t": "BioSpace",
+    "u": "https://www.biospace.com/events/2027-asco-genitourinary-gu-cancers-symposium-gu27"
+   }
+  ],
+  "chk": "v2",
+  "id": "e016"
+ },
+ {
+  "date": "2027-02-23",
+  "kind": "PDUFA",
+  "company": "Arcutis",
+  "drug": "Zoryve (roflumilast)",
+  "indication": "영아 아토피(3개월+)",
+  "detail": "sNDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e017"
+ },
+ {
+  "date": "2027-02-27",
+  "kind": "PDUFA",
+  "company": "Cullinan",
+  "drug": "zipalertinib (CLN-081)",
+  "indication": "EGFR ex20 NSCLC(백금 후)",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e018"
+ },
+ {
+  "date": "2027-02-28",
+  "kind": "PDUFA",
+  "company": "Apnimed",
+  "drug": "AD109",
+  "indication": "성인 폐쇄성 수면무호흡",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e019"
+ },
+ {
+  "date": "2027-02-28",
+  "kind": "PDUFA",
+  "company": "BioMarin",
+  "drug": "Voxzogo (vosoritide)",
+  "indication": "소아 연골무형성증 정식승인",
+  "detail": "sNDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e020"
+ },
+ {
+  "date": "2027-02-28",
+  "kind": "PDUFA",
+  "company": "Vertex",
+  "drug": "povetacicept",
+  "indication": "IgA 신병증",
+  "detail": "BLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e021"
+ },
+ {
+  "date": "2027-02-28",
+  "kind": "PDUFA",
+  "company": "Sarepta",
+  "drug": "Amondys 45 / Vyondys 53",
+  "indication": "DMD exon 45·53 정식승인",
+  "detail": "",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e022"
+ },
+ {
+  "date": "2027-02-28",
+  "kind": "PDUFA",
+  "company": "Palvella",
+  "drug": "Qtorin (rapamycin)",
+  "indication": "미세낭포성 림프관기형",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e023"
+ },
+ {
+  "date": "2027-03",
+  "kind": "데이터 발표",
+  "company": "Annovis Bio",
+  "drug": "buntanetap",
+  "indication": "초기 알츠하이머",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e024"
+ },
+ {
+  "date": "2027-03-03",
+  "kind": "PDUFA",
+  "company": "Exelixis",
+  "drug": "zanzalintinib",
+  "indication": "전이성 대장암(치료 후)",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e025"
+ },
+ {
+  "date": "2027-03-10",
+  "kind": "PDUFA",
+  "company": "Intellia",
+  "drug": "lonvoguran ziclumeran",
+  "indication": "유전성 혈관부종",
+  "detail": "BLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e026"
+ },
+ {
+  "date": "2027-03-11",
+  "kind": "PDUFA",
+  "company": "BMS",
+  "drug": "Reblozyl (luspatercept)",
+  "indication": "골수섬유증 빈혈",
+  "detail": "sBLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e027"
+ },
+ {
+  "date": "2027-03-16",
+  "kind": "PDUFA",
+  "company": "Aquestive",
+  "drug": "Anaphylm",
+  "indication": "아나필락시스",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e028"
+ },
+ {
+  "date": "2027-03-17",
+  "kind": "PDUFA",
+  "company": "Corcept",
+  "drug": "relacorilant",
+  "indication": "쿠싱증후군",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e029"
+ },
+ {
+  "date": "2027-03-22",
+  "kind": "PDUFA",
+  "company": "Merck & Co",
+  "drug": "Enflonsia (clesrovimab)",
+  "indication": "고위험 소아 RSV 2시즌",
+  "detail": "sBLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e030"
+ },
+ {
+  "date": "2027-03-25",
+  "kind": "PDUFA",
+  "company": "Unicycive",
+  "drug": "oxylanthanum carbonate",
+  "indication": "투석 환자 고인산혈증",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e031"
+ },
+ {
+  "date": "2027-03-31",
+  "kind": "PDUFA",
+  "company": "Atara",
+  "drug": "Ebvallo (tabelecleucel)",
+  "indication": "EBV+ PTLD",
+  "detail": "BLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e032"
+ },
+ {
+  "date": "2027-04-01",
+  "kind": "PDUFA",
+  "company": "Harmony",
+  "drug": "pitolisant GR",
+  "indication": "기면증",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e033"
+ },
+ {
+  "date": "2027-04-02",
+  "kind": "학회",
+  "company": "AACR Annual Meeting",
+  "drug": "",
+  "indication": "",
+  "detail": "올랜도 · 4/2~7",
+  "src": [
+   {
+    "t": "AACR",
+    "u": "https://www.aacr.org/?p=907992"
+   }
+  ],
+  "chk": "v1",
+  "id": "e034"
+ },
+ {
+  "date": "2027-04-14",
+  "kind": "PDUFA",
+  "company": "Inhibrx",
+  "drug": "ozekibart",
+  "indication": "연골육종",
+  "detail": "BLA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e035"
+ },
+ {
+  "date": "2027-04-22",
+  "kind": "PDUFA",
+  "company": "Merck & Co",
+  "drug": "Idvynso (doravirine+islatravir)",
+  "indication": "성인 HIV",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e036"
+ },
+ {
+  "date": "2027-04-23",
+  "kind": "PDUFA",
+  "company": "Pharvaris",
+  "drug": "deucrictibant",
+  "indication": "HAE 발작",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e037"
+ },
+ {
+  "date": "2027-04-28",
+  "kind": "PDUFA",
+  "company": "Immunome",
+  "drug": "varegacestat",
+  "indication": "데스모이드 종양",
+  "detail": "NDA",
+  "src": [
+   {
+    "t": "PDUFA Calendar(GitHub)",
+    "u": "https://github.com/founden-bot/pdufa-calendar"
+   }
+  ],
+  "chk": "v1",
+  "id": "e038"
+ },
+ {
+  "date": "2027-05-01",
+  "kind": "학회",
+  "company": "AAN Annual Meeting",
+  "drug": "",
+  "indication": "",
+  "detail": "워싱턴 D.C. · 5/1~5",
+  "src": [
+   {
+    "t": "BioPharma Dive",
+    "u": "https://www.biopharmadive.com/news/top-biotech-pharma-medical-conferences-2027/"
+   }
+  ],
+  "chk": "v1",
+  "id": "e039"
+ },
+ {
+  "date": "2027-09-17",
+  "kind": "학회",
+  "company": "ESMO Congress",
+  "drug": "",
+  "indication": "",
+  "detail": "바르셀로나 · 9/17~21",
+  "src": [
+   {
+    "t": "BioPharma Dive",
+    "u": "https://www.biopharmadive.com/news/top-biotech-pharma-medical-conferences-2027/832075/"
+   }
+  ],
+  "chk": "v1",
+  "id": "e040"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "NewAmsterdam",
+  "drug": "obicetrapib",
+  "indication": "ASCVD 결과시험(PREVAIL)",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e041"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "MoonLake",
+  "drug": "sonelokimab",
+  "indication": "건선성 관절염(IZAR-2)",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e042"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Olema",
+  "drug": "palazestrant",
+  "indication": "ER+/HER2- 전이성 유방암",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e043"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Lexicon",
+  "drug": "sotagliflozin",
+  "indication": "비후성 심근병증",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e044"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Exelixis",
+  "drug": "zanzalintinib+nivolumab",
+  "indication": "비투명세포 RCC",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e045"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Axsome",
+  "drug": "solriamfetol",
+  "indication": "폭식장애",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e046"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Pharvaris",
+  "drug": "deucrictibant XR",
+  "indication": "후천성 혈관부종",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e047"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Cartesian",
+  "drug": "Descartes-08",
+  "indication": "중증근무력증",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e048"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Annexon",
+  "drug": "vonaprument",
+  "indication": "지도모양 위축",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e049"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Vir",
+  "drug": "elebsiran+tobevibart",
+  "indication": "만성 D형 간염",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e050"
+ },
+ {
+  "date": "2027-Q1",
+  "kind": "데이터 발표",
+  "company": "Atea",
+  "drug": "bemnifosbuvir/ruzasvir",
+  "indication": "만성 C형 간염(해외 3상)",
+  "detail": "3상",
+  "src": [
+   {
+    "t": "BiopharmaWatch",
+    "u": "https://www.biopharmawatch.com/blog/biotech-catalyst-calendar-q1-2027"
+   }
+  ],
+  "chk": "v1",
+  "id": "e051"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "PDUFA",
+  "company": "Cogent",
+  "drug": "bezuclastinib",
+  "indication": "비진행성 전신 비만세포증(NonAdvSM)",
+  "detail": "회사 12/8 발표: FDA가 ETASU REMS 요구, PDUFA 연장 예상(새 날짜 미발표). GIST 적응증은 11/24 승인(Ekitna)",
+  "src": [
+   {
+    "t": "OncLive",
+    "u": "https://www.onclive.com/view/fda-will-require-rems-for-bezuclastinib-in-nonadvanced-systemic-mastocytosis"
+   },
+   {
+    "t": "HCPLive",
+    "u": "https://www.hcplive.com/view/bezuclastinib-pdufa-date-extended-fda-requires-rems-nonadvsm"
+   }
+  ],
+  "chk": "v2",
+  "id": "e052"
+ }
 ]

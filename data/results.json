@@ -1,198 +1,368 @@
 [
-{
-"date": "2026-Q1",
-"company": "BridgeBio",
-"drug": "infigratinib",
-"trial": "PROPEL 3",
-"indication": "소아 연골무형성증",
-"phase": "3상",
-"outcome": "충족",
-"detail": "52주 AHV 변화 p<0.0001 → PDUFA 2027-02-04",
-"src": [
-{
-"t": "New Science",
-"u": "https://newscience.ac/biotech-milestones-2026"
-}
-],
-"chk": "v1",
-"id": "r001"
-},
-{
-"date": "2026-12-22",
-"company": "AstraZeneca",
-"drug": "Saphnelo (anifrolumab)",
-"trial": "LAVENDER",
-"indication": "피부 루푸스(CLE)",
-"phase": "3상",
-"outcome": "충족",
-"detail": "1차 및 모든 주요 2차 평가변수 충족(회사 발표, 수치 미공개)",
-"src": [
-{
-"t": "BioSpace",
-"u": "https://www.biospace.com/phase-iii-clinical-trials"
-},
-{
-"t": "PharmaShots",
-"u": "https://pharmashots.substack.com/p/pharmashots-weekly-dec-28-2026-edition"
-}
-],
-"chk": "v2",
-"id": "r002"
-},
-{
-"date": "2026-12-22",
-"company": "Novartis",
-"drug": "ianalumab",
-"trial": "VAYHIT1",
-"indication": "1차 치료 ITP",
-"phase": "3상",
-"outcome": "미충족",
-"detail": "1차 평가변수 미충족, 수치상 ianalumab 우세",
-"src": [
-{
-"t": "BioSpace",
-"u": "https://www.biospace.com/phase-iii-clinical-trials"
-},
-{
-"t": "PharmaShots",
-"u": "https://pharmashots.substack.com/p/pharmashots-weekly-dec-28-2026-edition"
-}
-],
-"chk": "v2",
-"id": "r003"
-},
-{
-"date": "2026-12-08",
-"company": "Johnson & Johnson",
-"drug": "TECVAYLI+DARZALEX",
-"trial": "MajesTEC-3",
-"indication": "재발·불응 다발골수종",
-"phase": "3상",
-"outcome": "충족",
-"detail": "36개월 PFS 83.4% vs 29.7%, HR 0.17 (EBR 2026 발표·NEJM)",
-"src": [
-{
-"t": "J&J EBR 2026 대시보드(교차검증 기록)",
-"u": "https://claude.ai/artifact/DADS66kzhmoSzuFBjh7s4V"
-}
-],
-"chk": "v2",
-"id": "r004"
-},
-{
-"date": "2026-12-03",
-"company": "Biogen",
-"drug": "litifilimab",
-"trial": "AMETHYST",
-"indication": "피부 루푸스(CLE)",
-"phase": "3상",
-"outcome": "충족",
-"detail": "1차 평가변수 CLASI-70(24주) p=0.0001, 주요 2차 평가변수 모두 충족, n=455",
-"src": [
-{
-"t": "Biogen IR",
-"u": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
-},
-{
-"t": "Below the Topline",
-"u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
-}
-],
-"chk": "v2",
-"id": "r005"
-},
-{
-"date": "2026-12-03",
-"company": "Biogen",
-"drug": "litifilimab",
-"trial": "TOPAZ-1·TOPAZ-2",
-"indication": "전신 루푸스(SLE)",
-"phase": "3상",
-"outcome": "미충족",
-"detail": "SRI-4(52주) 1차 평가변수 미충족, 수치상 위약 대비 개선",
-"src": [
-{
-"t": "Biogen IR",
-"u": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
-},
-{
-"t": "6ix",
-"u": "https://6ix.com/news/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus"
-}
-],
-"chk": "v2",
-"id": "r006"
-},
-{
-"date": "2026-12-02",
-"company": "Atea",
-"drug": "bemnifosbuvir/ruzasvir",
-"trial": "C-BEYOND",
-"indication": "만성 C형 간염",
-"phase": "3상",
-"outcome": "충족",
-"detail": "SOF/VEL 대비 비열등성(mITT) 1차 평가변수 충족",
-"src": [
-{
-"t": "New Science",
-"u": "https://newscience.ac/biotech-milestones-2026"
-}
-],
-"chk": "v1",
-"id": "r007"
-},
-{
-"date": "2026-12",
-"company": "Roche",
-"drug": "obinutuzumab",
-"trial": "ALLEGORY",
-"indication": "SLE",
-"phase": "3상",
-"outcome": "충족",
-"detail": "52주 반응 76.7% vs 53.5%; 프레드니손 7.5mg/일 미만 감량 80.0% vs 54.1%",
-"src": [
-{
-"t": "Below the Topline",
-"u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
-}
-],
-"chk": "v1",
-"id": "r008"
-},
-{
-"date": "2026-12",
-"company": "Novartis",
-"drug": "remibrutinib",
-"trial": "3상 2건",
-"indication": "화농성 한선염",
-"phase": "3상",
-"outcome": "혼재",
-"detail": "2건 중 1건 1차 평가변수 충족, 1건 미충족",
-"src": [
-{
-"t": "Below the Topline",
-"u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
-}
-],
-"chk": "v1",
-"id": "r009"
-},
-{
-"date": "2026-11-16",
-"company": "(Below the Topline 기재)",
-"drug": "HLP003",
-"trial": "APPROACH",
-"indication": "주요우울장애 보조요법",
-"phase": "3상",
-"outcome": "충족",
-"detail": "6주 위약 보정 MADRS 7.6점 개선",
-"src": [
-{
-"t": "Below the Topline",
-"u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
-}
-],
-"chk": "v1",
-"id": "r010"
-}
+ {
+  "date": "2026-12-22",
+  "company": "Regeneron",
+  "drug": "cemdisiran+pozelimab (cemdi-poze)",
+  "trial": "ACCESS-1 Cohort B",
+  "indication": "발작성 야간 혈색소뇨증(PNH)",
+  "phase": "3상",
+  "outcome": "충족",
+  "detail": "에쿨리주맙 대비 비열등성 공동 1차 평가변수(수혈 회피·용혈 조절) 충족; 26주 수혈 비발생 74.0% vs 59.7%, 총 수혈 45 vs 94회(각 n=77); 2027년 미국 허가 신청 예정",
+  "src": [
+   {
+    "t": "GlobeNewswire(Regeneron)",
+    "u": "https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/index.html"
+   },
+   {
+    "t": "HCPLive",
+    "u": "https://www.hcplive.com/view/cemdi-poze-noninferior-eculizumab-transfusion-avoidance-hemolysis-pnh"
+   },
+   {
+    "t": "Fierce Pharma",
+    "u": "https://www.fiercepharma.com/pharma/eyeing-2027-filing-regeneron-rounds-out-case-veopoz-livsayis-combo-rare-blood-disorder-pnh"
+   }
+  ],
+  "chk": "v2",
+  "id": "r011"
+ },
+ {
+  "date": "2026-12-22",
+  "company": "Gilead/Kite",
+  "drug": "Zenddmya (anitocabtagene autoleucel)",
+  "trial": "iMMagine-1",
+  "indication": "재발·불응 다발골수종(3차 이상 치료 후)",
+  "phase": "2상(허가 근거)",
+  "outcome": "승인",
+  "detail": "FDA 가속승인. ORR 96%·CR 76%(n=117, BioPharm International) / ORR 95%(평가가능 n=113, OncLive). Drugs.com은 승인일 12/21로 기재",
+  "src": [
+   {
+    "t": "AJMC",
+    "u": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma"
+   },
+   {
+    "t": "BioPharm International",
+    "u": "https://www.biopharminternational.com/view/fda-zenddmya-relapsed-refractory-multiple-myeloma"
+   },
+   {
+    "t": "OncLive",
+    "u": "https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma"
+   }
+  ],
+  "chk": "v2",
+  "id": "r013"
+ },
+ {
+  "date": "2026-12-22",
+  "company": "AstraZeneca",
+  "drug": "Saphnelo (anifrolumab)",
+  "trial": "LAVENDER",
+  "indication": "피부 루푸스(CLE)",
+  "phase": "3상",
+  "outcome": "충족",
+  "detail": "1차 및 모든 주요 2차 평가변수 충족(회사 발표, 수치 미공개)",
+  "src": [
+   {
+    "t": "BioSpace",
+    "u": "https://www.biospace.com/phase-iii-clinical-trials"
+   },
+   {
+    "t": "PharmaShots",
+    "u": "https://pharmashots.substack.com/p/pharmashots-weekly-dec-28-2026-edition"
+   }
+  ],
+  "chk": "v2",
+  "id": "r002"
+ },
+ {
+  "date": "2026-12-22",
+  "company": "Novartis",
+  "drug": "ianalumab",
+  "trial": "VAYHIT1",
+  "indication": "1차 치료 ITP",
+  "phase": "3상",
+  "outcome": "미충족",
+  "detail": "1차 평가변수 미충족, 수치상 ianalumab 우세",
+  "src": [
+   {
+    "t": "BioSpace",
+    "u": "https://www.biospace.com/phase-iii-clinical-trials"
+   },
+   {
+    "t": "PharmaShots",
+    "u": "https://pharmashots.substack.com/p/pharmashots-weekly-dec-28-2026-edition"
+   }
+  ],
+  "chk": "v2",
+  "id": "r003"
+ },
+ {
+  "date": "2026-12-21",
+  "company": "Incyte",
+  "drug": "Opzelura (ruxolitinib cream 1.5%)",
+  "trial": "TRuE-HS1·TRuE-HS2",
+  "indication": "경증~중등증 화농성 한선염(HS)",
+  "phase": "3상",
+  "outcome": "혼재",
+  "detail": "TRuE-HS1 HiSCR75(16주) 충족 p=0.0001; TRuE-HS2 미충족(수치상 우세); 통합분석 HiSCR75 p=0.0034",
+  "src": [
+   {
+    "t": "Business Wire(Incyte)",
+    "u": "https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa"
+   },
+   {
+    "t": "HCPLive",
+    "u": "https://www.hcplive.com/view/ruxolitinib-cream-primary-end-point-phase-3-true-hs-trials"
+   }
+  ],
+  "chk": "v2",
+  "id": "r012"
+ },
+ {
+  "date": "2026-12-19",
+  "company": "Camurus",
+  "drug": "CAM2029 (Oclaiz, octreotide 서방형)",
+  "trial": "NDA",
+  "indication": "말단비대증",
+  "phase": "NDA",
+  "outcome": "CRL",
+  "detail": "유럽 CMO 실사 지적사항 사유, 효능·안전성·품질 문제 제기 없음; 미국 제조소로 변경해 재제출 예정(PDUFA 12/18)",
+  "src": [
+   {
+    "t": "HCPLive",
+    "u": "https://www.hcplive.com/view/fda-issues-second-complete-response-letter-cam2029-acromegaly"
+   },
+   {
+    "t": "Fierce Pharma",
+    "u": "https://www.fiercepharma.com/pharma/camurus-taps-new-us-manufacturing-partner-after-3rd-production-tinged-fda-rejection"
+   },
+   {
+    "t": "pharmaphorum",
+    "u": "https://pharmaphorum.com/news/camurus-acromegaly-drug-turned-down-fda-again"
+   }
+  ],
+  "chk": "v2",
+  "id": "r016"
+ },
+ {
+  "date": "2026-12-18",
+  "company": "Mineralys",
+  "drug": "Lohypto (lorundrostat)",
+  "trial": "Launch-HTN 등",
+  "indication": "조절되지 않는 고혈압(병용)",
+  "phase": "NDA",
+  "outcome": "승인",
+  "detail": "25·50mg 정제, 타 항고혈압제 병용; 회사 발표 12/21, 2027년 1월 초 미국 출시 예정",
+  "src": [
+   {
+    "t": "Drugs.com",
+    "u": "https://www.drugs.com/history/lohypto.html"
+   },
+   {
+    "t": "2 Minute Medicine",
+    "u": "https://www.2minutemedicine.com/fda-approvals/"
+   },
+   {
+    "t": "HCPLive",
+    "u": "https://www.hcplive.com/view/fda-approves-lorundrostat-lohypto-for-hypertension"
+   }
+  ],
+  "chk": "v2",
+  "id": "r014"
+ },
+ {
+  "date": "2026-12-18",
+  "company": "Hansa Biopharma",
+  "drug": "imlifidase",
+  "trial": "BLA",
+  "indication": "고감작 신장이식 환자 탈감작",
+  "phase": "BLA",
+  "outcome": "CRL",
+  "detail": "위탁생산 시설 CGMP 결함 사유, 임상 데이터 관련 아님(회사 발표)",
+  "src": [
+   {
+    "t": "BioPharm International",
+    "u": "https://www.biopharminternational.com/view/fda-issues-complete-response-letter-for-hansa-s-imlifidase-over-manufacturing-deficiencies"
+   },
+   {
+    "t": "PharmExec",
+    "u": "https://www.pharmexec.com/view/fda-sends-complete-response-letter-hansa-camurus"
+   }
+  ],
+  "chk": "v2",
+  "id": "r015"
+ },
+ {
+  "date": "2026-12-14",
+  "company": "Praxis Precision Medicines",
+  "drug": "relutrigine",
+  "trial": "NDA",
+  "indication": "SCN2A·SCN8A 발달성 뇌전증성 뇌병증",
+  "phase": "NDA",
+  "outcome": "CRL",
+  "detail": "FDA: 해당 시험을 적절하고 잘 통제된 시험으로 볼 수 없다고 판단(CRL 공개본). 회사 SEC 공시 12/15",
+  "src": [
+   {
+    "t": "FDA CRL 2026(GitHub)",
+    "u": "https://github.com/founden-bot/fda-complete-response-letters/releases/tag/2026"
+   },
+   {
+    "t": "Tracadex",
+    "u": "https://www.tracadex.com/fda-approvals/2026-12"
+   }
+  ],
+  "chk": "v2",
+  "id": "r017"
+ },
+ {
+  "date": "2026-12-08",
+  "company": "Johnson & Johnson",
+  "drug": "TECVAYLI+DARZALEX",
+  "trial": "MajesTEC-3",
+  "indication": "재발·불응 다발골수종",
+  "phase": "3상",
+  "outcome": "충족",
+  "detail": "36개월 PFS 83.4% vs 29.7%, HR 0.17 (EBR 2026 발표·NEJM)",
+  "src": [
+   {
+    "t": "J&J EBR 2026 대시보드(교차검증 기록)",
+    "u": "https://claude.ai/artifact/DADS66kzhmoSzuFBjh7s4V"
+   }
+  ],
+  "chk": "v2",
+  "id": "r004"
+ },
+ {
+  "date": "2026-12-03",
+  "company": "Biogen",
+  "drug": "litifilimab",
+  "trial": "AMETHYST",
+  "indication": "피부 루푸스(CLE)",
+  "phase": "3상",
+  "outcome": "충족",
+  "detail": "1차 평가변수 CLASI-70(24주) p=0.0001, 주요 2차 평가변수 모두 충족, n=455",
+  "src": [
+   {
+    "t": "Biogen IR",
+    "u": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+   },
+   {
+    "t": "Below the Topline",
+    "u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
+   }
+  ],
+  "chk": "v2",
+  "id": "r005"
+ },
+ {
+  "date": "2026-12-03",
+  "company": "Biogen",
+  "drug": "litifilimab",
+  "trial": "TOPAZ-1·TOPAZ-2",
+  "indication": "전신 루푸스(SLE)",
+  "phase": "3상",
+  "outcome": "미충족",
+  "detail": "SRI-4(52주) 1차 평가변수 미충족, 수치상 위약 대비 개선",
+  "src": [
+   {
+    "t": "Biogen IR",
+    "u": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+   },
+   {
+    "t": "6ix",
+    "u": "https://6ix.com/news/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus"
+   }
+  ],
+  "chk": "v2",
+  "id": "r006"
+ },
+ {
+  "date": "2026-12-02",
+  "company": "Atea",
+  "drug": "bemnifosbuvir/ruzasvir",
+  "trial": "C-BEYOND",
+  "indication": "만성 C형 간염",
+  "phase": "3상",
+  "outcome": "충족",
+  "detail": "SOF/VEL 대비 비열등성(mITT) 1차 평가변수 충족",
+  "src": [
+   {
+    "t": "New Science",
+    "u": "https://newscience.ac/biotech-milestones-2026"
+   }
+  ],
+  "chk": "v1",
+  "id": "r007"
+ },
+ {
+  "date": "2026-12",
+  "company": "Roche",
+  "drug": "obinutuzumab",
+  "trial": "ALLEGORY",
+  "indication": "SLE",
+  "phase": "3상",
+  "outcome": "충족",
+  "detail": "52주 반응 76.7% vs 53.5%; 프레드니손 7.5mg/일 미만 감량 80.0% vs 54.1%",
+  "src": [
+   {
+    "t": "Below the Topline",
+    "u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
+   }
+  ],
+  "chk": "v1",
+  "id": "r008"
+ },
+ {
+  "date": "2026-12",
+  "company": "Novartis",
+  "drug": "remibrutinib",
+  "trial": "3상 2건",
+  "indication": "화농성 한선염",
+  "phase": "3상",
+  "outcome": "혼재",
+  "detail": "2건 중 1건 1차 평가변수 충족, 1건 미충족",
+  "src": [
+   {
+    "t": "Below the Topline",
+    "u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
+   }
+  ],
+  "chk": "v1",
+  "id": "r009"
+ },
+ {
+  "date": "2026-11-16",
+  "company": "(Below the Topline 기재)",
+  "drug": "HLP003",
+  "trial": "APPROACH",
+  "indication": "주요우울장애 보조요법",
+  "phase": "3상",
+  "outcome": "충족",
+  "detail": "6주 위약 보정 MADRS 7.6점 개선",
+  "src": [
+   {
+    "t": "Below the Topline",
+    "u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
+   }
+  ],
+  "chk": "v1",
+  "id": "r010"
+ },
+ {
+  "date": "2026-Q1",
+  "company": "BridgeBio",
+  "drug": "infigratinib",
+  "trial": "PROPEL 3",
+  "indication": "소아 연골무형성증",
+  "phase": "3상",
+  "outcome": "충족",
+  "detail": "52주 AHV 변화 p<0.0001 → PDUFA 2027-02-04",
+  "src": [
+   {
+    "t": "New Science",
+    "u": "https://newscience.ac/biotech-milestones-2026"
+   }
+  ],
+  "chk": "v1",
+  "id": "r001"
+ }
 ]

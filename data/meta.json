@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "since": "2026-01-01",
  "aggregates": [
   {
@@ -40,13 +40,13 @@
    ]
   },
   {
-   "k": "FDA CDER 신약 승인 2026",
-   "v": "출처별 상이: 58건(12월 초, CPHI) / 54건(10월 기준, 2 Minute Medicine)",
-   "chk": "warn",
+   "k": "FDA 신약 승인 2026 (CDER+CBER)",
+   "v": "70건 (12/21 기준; 이전 CDER 단독 집계: 58건(CPHI, 12월 초) / 54건(10월))",
+   "chk": "v2",
    "src": [
     {
-     "t": "CPHI",
-     "u": "https://www.cphi-online.com/news/novel-drug-approvals-2026-a-busy-year-for-the-us-fda/"
+     "t": "GeneOnline",
+     "u": "https://www.geneonline.com/2026-fda-drug-approvals-reach-a-record-70-as-first-in-class-therapies-redefine-care/"
     },
     {
      "t": "2 Minute Medicine",
@@ -60,6 +60,11 @@
    "date": "2026-12-29",
    "type": "초기 구축",
    "text": "2026.01~12 글로벌 10억$+ M&A 56건, 중국발 10억$+ 라이선스 44건, 국내 기술수출 14건, PDUFA 33건, 데이터 발표 12건, 학회 6건, 임상 결과 10건 수록"
+  },
+  {
+   "date": "2026-12-30",
+   "type": "자동 갱신",
+   "text": "딜 5건 추가·0건 수정(Amgen–Soufflé, J&J–VERAXA, Sobi–Ribo, HK이노엔 케이캡 유럽·일본; 12월 누락분 포함), 일정 1건 추가(Cogent bezuclastinib PDUFA 연장 예상), 결과 7건 추가(3상 2·승인 2·CRL 3), FDA 승인 연간 집계 갱신"
   }
  ],
  "notes": [
