@@ -1,0 +1,71 @@
+{
+ "updated": "2026-12-29",
+ "since": "2026-01-01",
+ "aggregates": [
+  {
+   "k": "2026 바이오파마 M&A (BioSpace 집계)",
+   "v": "93건 · 2,311억$",
+   "chk": "v1",
+   "src": [
+    {
+     "t": "BioSpace",
+     "u": "https://www.biospace.com/business/the-year-in-biopharma-m-a-when-sanofi-broke-the-megadeal-floodgate"
+    }
+   ]
+  },
+  {
+   "k": "2026 국내 기술수출 (제약바이오협회, 12/21 기준)",
+   "v": "17건 · 공개 규모 약 23.2조원 (2025: 20건 · 27.6조원)",
+   "chk": "v2",
+   "src": [
+    {
+     "t": "뉴시스",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923823"
+    },
+    {
+     "t": "SBS Biz",
+     "u": "https://biz.sbs.co.kr/amp/article/20000354574"
+    }
+   ]
+  },
+  {
+   "k": "2026 국내 기술수출 (메디게이트 집계)",
+   "v": "17건 · 규모 공개 13건 합산 최대 152.3억$ + 1.57억€ (약 22조원)",
+   "chk": "v1",
+   "src": [
+    {
+     "t": "메디게이트뉴스",
+     "u": "https://www.medigatenews.com/news/1768640508"
+    }
+   ]
+  },
+  {
+   "k": "FDA CDER 신약 승인 2026",
+   "v": "출처별 상이: 58건(12월 초, CPHI) / 54건(10월 기준, 2 Minute Medicine)",
+   "chk": "warn",
+   "src": [
+    {
+     "t": "CPHI",
+     "u": "https://www.cphi-online.com/news/novel-drug-approvals-2026-a-busy-year-for-the-us-fda/"
+    },
+    {
+     "t": "2 Minute Medicine",
+     "u": "https://www.2minutemedicine.com/fda-approvals/"
+    }
+   ]
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-29",
+   "type": "초기 구축",
+   "text": "2026.01~12 글로벌 10억$+ M&A 56건, 중국발 10억$+ 라이선스 44건, 국내 기술수출 14건, PDUFA 33건, 데이터 발표 12건, 학회 6건, 임상 결과 10건 수록"
+  }
+ ],
+ "notes": [
+  "M&A·중국 라이선스 표는 총액 10억$ 이상 건만 수록(Life Science Daily 트래커 기준). 그 미만 딜은 미수록.",
+  "총액(total)은 선급금+마일스톤 최대치(biobucks) 기준. CVR 포함 여부는 출처별로 다를 수 있음.",
+  "단일 트래커 출처만 확인된 항목은 1차, 독립 출처 2곳 이상 일치 항목은 ✓2+, 출처 간 수치가 다르면 주의.",
+  "PDUFA 일정은 회사 공시 기준이며 연기·조기 결정이 발생할 수 있음."
+ ]
+}

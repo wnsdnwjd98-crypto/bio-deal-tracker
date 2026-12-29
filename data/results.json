@@ -1,0 +1,198 @@
+[
+{
+"date": "2026-Q1",
+"company": "BridgeBio",
+"drug": "infigratinib",
+"trial": "PROPEL 3",
+"indication": "소아 연골무형성증",
+"phase": "3상",
+"outcome": "충족",
+"detail": "52주 AHV 변화 p<0.0001 → PDUFA 2027-02-04",
+"src": [
+{
+"t": "New Science",
+"u": "https://newscience.ac/biotech-milestones-2026"
+}
+],
+"chk": "v1",
+"id": "r001"
+},
+{
+"date": "2026-12-22",
+"company": "AstraZeneca",
+"drug": "Saphnelo (anifrolumab)",
+"trial": "LAVENDER",
+"indication": "피부 루푸스(CLE)",
+"phase": "3상",
+"outcome": "충족",
+"detail": "1차 및 모든 주요 2차 평가변수 충족(회사 발표, 수치 미공개)",
+"src": [
+{
+"t": "BioSpace",
+"u": "https://www.biospace.com/phase-iii-clinical-trials"
+},
+{
+"t": "PharmaShots",
+"u": "https://pharmashots.substack.com/p/pharmashots-weekly-dec-28-2026-edition"
+}
+],
+"chk": "v2",
+"id": "r002"
+},
+{
+"date": "2026-12-22",
+"company": "Novartis",
+"drug": "ianalumab",
+"trial": "VAYHIT1",
+"indication": "1차 치료 ITP",
+"phase": "3상",
+"outcome": "미충족",
+"detail": "1차 평가변수 미충족, 수치상 ianalumab 우세",
+"src": [
+{
+"t": "BioSpace",
+"u": "https://www.biospace.com/phase-iii-clinical-trials"
+},
+{
+"t": "PharmaShots",
+"u": "https://pharmashots.substack.com/p/pharmashots-weekly-dec-28-2026-edition"
+}
+],
+"chk": "v2",
+"id": "r003"
+},
+{
+"date": "2026-12-08",
+"company": "Johnson & Johnson",
+"drug": "TECVAYLI+DARZALEX",
+"trial": "MajesTEC-3",
+"indication": "재발·불응 다발골수종",
+"phase": "3상",
+"outcome": "충족",
+"detail": "36개월 PFS 83.4% vs 29.7%, HR 0.17 (EBR 2026 발표·NEJM)",
+"src": [
+{
+"t": "J&J EBR 2026 대시보드(교차검증 기록)",
+"u": "https://claude.ai/artifact/DADS66kzhmoSzuFBjh7s4V"
+}
+],
+"chk": "v2",
+"id": "r004"
+},
+{
+"date": "2026-12-03",
+"company": "Biogen",
+"drug": "litifilimab",
+"trial": "AMETHYST",
+"indication": "피부 루푸스(CLE)",
+"phase": "3상",
+"outcome": "충족",
+"detail": "1차 평가변수 CLASI-70(24주) p=0.0001, 주요 2차 평가변수 모두 충족, n=455",
+"src": [
+{
+"t": "Biogen IR",
+"u": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+},
+{
+"t": "Below the Topline",
+"u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
+}
+],
+"chk": "v2",
+"id": "r005"
+},
+{
+"date": "2026-12-03",
+"company": "Biogen",
+"drug": "litifilimab",
+"trial": "TOPAZ-1·TOPAZ-2",
+"indication": "전신 루푸스(SLE)",
+"phase": "3상",
+"outcome": "미충족",
+"detail": "SRI-4(52주) 1차 평가변수 미충족, 수치상 위약 대비 개선",
+"src": [
+{
+"t": "Biogen IR",
+"u": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+},
+{
+"t": "6ix",
+"u": "https://6ix.com/news/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus"
+}
+],
+"chk": "v2",
+"id": "r006"
+},
+{
+"date": "2026-12-02",
+"company": "Atea",
+"drug": "bemnifosbuvir/ruzasvir",
+"trial": "C-BEYOND",
+"indication": "만성 C형 간염",
+"phase": "3상",
+"outcome": "충족",
+"detail": "SOF/VEL 대비 비열등성(mITT) 1차 평가변수 충족",
+"src": [
+{
+"t": "New Science",
+"u": "https://newscience.ac/biotech-milestones-2026"
+}
+],
+"chk": "v1",
+"id": "r007"
+},
+{
+"date": "2026-12",
+"company": "Roche",
+"drug": "obinutuzumab",
+"trial": "ALLEGORY",
+"indication": "SLE",
+"phase": "3상",
+"outcome": "충족",
+"detail": "52주 반응 76.7% vs 53.5%; 프레드니손 7.5mg/일 미만 감량 80.0% vs 54.1%",
+"src": [
+{
+"t": "Below the Topline",
+"u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
+}
+],
+"chk": "v1",
+"id": "r008"
+},
+{
+"date": "2026-12",
+"company": "Novartis",
+"drug": "remibrutinib",
+"trial": "3상 2건",
+"indication": "화농성 한선염",
+"phase": "3상",
+"outcome": "혼재",
+"detail": "2건 중 1건 1차 평가변수 충족, 1건 미충족",
+"src": [
+{
+"t": "Below the Topline",
+"u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
+}
+],
+"chk": "v1",
+"id": "r009"
+},
+{
+"date": "2026-11-16",
+"company": "(Below the Topline 기재)",
+"drug": "HLP003",
+"trial": "APPROACH",
+"indication": "주요우울장애 보조요법",
+"phase": "3상",
+"outcome": "충족",
+"detail": "6주 위약 보정 MADRS 7.6점 개선",
+"src": [
+{
+"t": "Below the Topline",
+"u": "https://www.belowthetopline.com/p/weekly-brief-nov-30-to-dec-6-2026"
+}
+],
+"chk": "v1",
+"id": "r010"
+}
+]

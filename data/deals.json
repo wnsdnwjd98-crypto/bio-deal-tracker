@@ -1,0 +1,2642 @@
+[
+{
+"date": "2026-12-21",
+"buyer": "AbbVie",
+"target": "Raynovent",
+"type": "라이선스",
+"asset": "RAY1225 GLP-1/GIP",
+"area": "대사·비만",
+"stage": "중국 3상 완료",
+"upfront": 150,
+"total": 2200,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "BioBucks",
+"u": "https://www.biobucks.co/biotech-bdl-tracker"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d001"
+},
+{
+"date": "2026-12-16",
+"buyer": "Harmony Biosciences",
+"target": "Neurelis",
+"type": "M&A",
+"asset": "비강 디아제팜(뇌전증)",
+"area": "신경·정신",
+"stage": "상업화",
+"upfront": 585,
+"total": 1135,
+"region": "글로벌",
+"status": "진행(1Q27 예정)",
+"src": [
+{
+"t": "BioBucks",
+"u": "https://www.biobucks.co/biotech-ma-tracker"
+},
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d002"
+},
+{
+"date": "2026-12-16",
+"buyer": "GSK",
+"target": "Clement Therapeutics",
+"type": "M&A",
+"asset": "TSLP·IL-33 항체(호흡기)",
+"area": "호흡기",
+"stage": "",
+"upfront": null,
+"total": 1400,
+"region": "글로벌",
+"status": "진행",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d003"
+},
+{
+"date": "2026-12-15",
+"buyer": "AstraZeneca",
+"target": "Rhythm Pharmaceuticals",
+"type": "M&A",
+"asset": "MC4R(희귀 비만)",
+"area": "대사·비만",
+"stage": "상업화",
+"upfront": null,
+"total": 11200,
+"region": "글로벌",
+"status": "진행(1H27 예정)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d004"
+},
+{
+"date": "2026-12-15",
+"buyer": "Bayer",
+"target": "Ribo Life Science",
+"type": "라이선스",
+"asset": "심장 표적 siRNA 2종",
+"area": "심혈관·신장",
+"stage": "탐색",
+"upfront": 36,
+"total": 1110,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d005"
+},
+{
+"date": "2026-12-10",
+"buyer": "Bristol Myers Squibb",
+"target": "Halia Therapeutics",
+"type": "M&A",
+"asset": "NEK7(골수이형성)",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 1800,
+"region": "글로벌",
+"status": "진행",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d006"
+},
+{
+"date": "2026-12-09",
+"buyer": "Roche",
+"target": "Progentos Therapeutics",
+"type": "M&A",
+"asset": "다발성경화증(재수초화)",
+"area": "신경·정신",
+"stage": "초기",
+"upfront": null,
+"total": 1450,
+"region": "글로벌",
+"status": "발표",
+"src": [
+{
+"t": "PharmaLive",
+"u": "https://www.pharmalive.com/5-top-biopharma-investment-trends-of-2026"
+},
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d007"
+},
+{
+"date": "2026-12-01",
+"buyer": "Shionogi",
+"target": "F2G",
+"type": "M&A",
+"asset": "항진균제 olorofim",
+"area": "감염·백신",
+"stage": "",
+"upfront": 800,
+"total": 1550,
+"region": "글로벌",
+"status": "진행(1Q27 예정)",
+"src": [
+{
+"t": "BioBucks",
+"u": "https://www.biobucks.co/biotech-ma-tracker"
+},
+{
+"t": "PharmaLive",
+"u": "https://www.pharmalive.com/5-top-biopharma-investment-trends-of-2026"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d008"
+},
+{
+"date": "2026-12",
+"buyer": "WhiteHawk Therapeutics",
+"target": "앱티스(동아에스티)",
+"type": "라이선스",
+"asset": "AbClick ADC 접합 플랫폼(비독점)",
+"area": "항암",
+"stage": "플랫폼",
+"upfront": null,
+"total": null,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d009"
+},
+{
+"date": "2026-12",
+"buyer": "GL Pharma",
+"target": "지투지바이오",
+"type": "라이선스",
+"asset": "GB-5001 장기지속 알츠하이머",
+"area": "신경·정신",
+"stage": "",
+"upfront": null,
+"total": 99,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+}
+],
+"chk": "v1",
+"note": "최대 9,200만 유로(달러 환산 약 99백만$, 1.08 적용)",
+"id": "d010"
+},
+{
+"date": "2026-11-25",
+"buyer": "Bayer",
+"target": "Hansoh",
+"type": "라이선스",
+"asset": "HS-20122 EGFR×cMET 이중 ADC",
+"area": "항암",
+"stage": "1상",
+"upfront": 150,
+"total": 3250,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d011"
+},
+{
+"date": "2026-11-24",
+"buyer": "Sanofi",
+"target": "Insmed",
+"type": "M&A",
+"asset": "기관지확장증·폐감염",
+"area": "호흡기",
+"stage": "상업화",
+"upfront": null,
+"total": 41000,
+"region": "글로벌",
+"status": "진행(1H27 예정)",
+"src": [
+{
+"t": "BioSpace",
+"u": "https://www.biospace.com/business/the-year-in-biopharma-m-a-when-sanofi-broke-the-megadeal-floodgate"
+},
+{
+"t": "BiopharmIQ",
+"u": "https://www.biopharmiq.com/post/2026-bio-pharma-m-a-by-the-numbers"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d012"
+},
+{
+"date": "2026-11-19",
+"buyer": "Arcera",
+"target": "Innogen",
+"type": "라이선스",
+"asset": "efsubaglutide GLP-1(일부 국가)",
+"area": "대사·비만",
+"stage": "중국 승인",
+"upfront": 15,
+"total": 1000,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d013"
+},
+{
+"date": "2026-11-18",
+"buyer": "Pfizer",
+"target": "Starna Therapeutics",
+"type": "라이선스",
+"asset": "in vivo CAR-T 3종(자가면역)",
+"area": "면역·염증",
+"stage": "전임상",
+"upfront": 330,
+"total": 2630,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d014"
+},
+{
+"date": "2026-11-16",
+"buyer": "Eli Lilly",
+"target": "Calytrix Bio",
+"type": "M&A",
+"asset": "골수섬유증·ET",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 1500,
+"region": "글로벌",
+"status": "진행",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d015"
+},
+{
+"date": "2026-11-16",
+"buyer": "Johnson & Johnson",
+"target": "Ollin Biosciences",
+"type": "M&A",
+"asset": "VEGF×Ang2 미니바디(망막)",
+"area": "안과",
+"stage": "3상",
+"upfront": 2200,
+"total": 3325,
+"region": "글로벌",
+"status": "진행(연내 종결 예정)",
+"src": [
+{
+"t": "Fierce Biotech",
+"u": "https://www.fiercebiotech.com/biotech/jj-pays-22b-upfront-ollin-challenge-roches-vabysmo"
+},
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d016"
+},
+{
+"date": "2026-11-09",
+"buyer": "argenx",
+"target": "Unnatural Products",
+"type": "M&A",
+"asset": "거대고리 펩타이드",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 1150,
+"region": "글로벌",
+"status": "종결(12/16)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d017"
+},
+{
+"date": "2026-11-04",
+"buyer": "Evommune",
+"target": "Hinova",
+"type": "라이선스",
+"asset": "EVO570 경구 VAV1 분해제",
+"area": "면역·염증",
+"stage": "전임상",
+"upfront": 20,
+"total": 1090,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d018"
+},
+{
+"date": "2026-10-27",
+"buyer": "Ferring",
+"target": "Gameto",
+"type": "M&A",
+"asset": "난임(IVF)",
+"area": "기타",
+"stage": "",
+"upfront": null,
+"total": 1380,
+"region": "글로벌",
+"status": "진행",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d019"
+},
+{
+"date": "2026-10-22",
+"buyer": "Gilead",
+"target": "PepStar(HCXT-2001)",
+"type": "M&A",
+"asset": "경구 IL-23R(IBD)",
+"area": "면역·염증",
+"stage": "1상",
+"upfront": 1275,
+"total": 1275,
+"region": "글로벌",
+"status": "진행",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d020"
+},
+{
+"date": "2026-10-19",
+"buyer": "Merck KGaA",
+"target": "Silence Therapeutics",
+"type": "M&A",
+"asset": "진성적혈구증가증(siRNA)",
+"area": "희귀질환",
+"stage": "",
+"upfront": null,
+"total": 1300,
+"region": "글로벌",
+"status": "진행(1Q27 예정)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d021"
+},
+{
+"date": "2026-10-19",
+"buyer": "Roche",
+"target": "Hansoh",
+"type": "라이선스",
+"asset": "ADC 2종 + 공동 표적",
+"area": "항암",
+"stage": "전임상",
+"upfront": 400,
+"total": 15500,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "Vision Life Sciences",
+"u": "https://visionlifesciences.com/insights/biotech-licensing-deal-tracker-2026"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d022"
+},
+{
+"date": "2026-10-19",
+"buyer": "Eli Lilly",
+"target": "METiS TechBio",
+"type": "라이선스",
+"asset": "AiLNP 조직 특이 LNP",
+"area": "기타",
+"stage": "탐색",
+"upfront": null,
+"total": 1100,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d023"
+},
+{
+"date": "2026-10-08",
+"buyer": "Viatris",
+"target": "Pacira BioSciences",
+"type": "M&A",
+"asset": "비마약성 진통",
+"area": "신경·정신",
+"stage": "상업화",
+"upfront": null,
+"total": 1650,
+"region": "글로벌",
+"status": "종결(11/17)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d024"
+},
+{
+"date": "2026-10-05",
+"buyer": "Shionogi",
+"target": "IntraBio",
+"type": "M&A",
+"asset": "니만-피크 C형",
+"area": "희귀질환",
+"stage": "",
+"upfront": null,
+"total": 2000,
+"region": "글로벌",
+"status": "종결(11/18)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d025"
+},
+{
+"date": "2026-10-02",
+"buyer": "Novartis",
+"target": "Abogen",
+"type": "라이선스",
+"asset": "ABO2203 mRNA CD19×CD3 TCE",
+"area": "면역·염증",
+"stage": "초기 임상",
+"upfront": 575,
+"total": 7800,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d026"
+},
+{
+"date": "2026-10",
+"buyer": "BioMarin",
+"target": "한미약품·GC녹십자",
+"type": "라이선스",
+"asset": "LA-GLA 파브리병",
+"area": "희귀질환",
+"stage": "",
+"upfront": 70,
+"total": 475,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "비즈워치",
+"u": "https://news.bizwatch.co.kr/article/healthcare/2026/12/23/0040"
+}
+],
+"chk": "v2",
+"note": "선급금은 계약총액 대비 14.7%로 역산한 추정치",
+"id": "d027"
+},
+{
+"date": "2026-09-29",
+"buyer": "Novo Nordisk",
+"target": "Hengrui",
+"type": "라이선스",
+"asset": "HRS-1596 경구 GLP-1R/GIPR",
+"area": "대사·비만",
+"stage": "1상 준비",
+"upfront": 300,
+"total": 2600,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d028"
+},
+{
+"date": "2026-09-28",
+"buyer": "Merck & Co",
+"target": "SciBrunch",
+"type": "라이선스",
+"asset": "SPR2015 경구 KRAS G12D",
+"area": "항암",
+"stage": "전임상",
+"upfront": 400,
+"total": 2130,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d029"
+},
+{
+"date": "2026-09-24",
+"buyer": "Eli Lilly",
+"target": "InnoCare",
+"type": "라이선스",
+"asset": "공동연구 5개 표적",
+"area": "항암",
+"stage": "탐색",
+"upfront": 100,
+"total": 3350,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d030"
+},
+{
+"date": "2026-09-21",
+"buyer": "Telix",
+"target": "ITM",
+"type": "M&A",
+"asset": "방사성의약품",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 2350,
+"region": "글로벌",
+"status": "진행(주주승인 12/1)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d031"
+},
+{
+"date": "2026-09-03",
+"buyer": "GSK",
+"target": "HUTCHMED",
+"type": "라이선스",
+"asset": "HMPL-A830 KRAS-EGFR 접합체",
+"area": "항암",
+"stage": "전임상",
+"upfront": 110,
+"total": 1300,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d032"
+},
+{
+"date": "2026-09-01",
+"buyer": "Roche",
+"target": "Simcere Zaiming",
+"type": "라이선스",
+"asset": "SIM0660 CD79a×CD19×CD3",
+"area": "면역·염증",
+"stage": "초기 임상",
+"upfront": 75,
+"total": 1530,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d033"
+},
+{
+"date": "2026-09",
+"buyer": "Novartis",
+"target": "알테오젠",
+"type": "라이선스",
+"asset": "ALT-B4 SC 제형 전환",
+"area": "기타",
+"stage": "플랫폼",
+"upfront": null,
+"total": 3223.2,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "메디파나",
+"u": "https://www.medipana.com/news/articleView.html?idxno=423454"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d034"
+},
+{
+"date": "2026-08-31",
+"buyer": "Eli Lilly",
+"target": "Merida Biosciences",
+"type": "M&A",
+"asset": "그레이브스병·TED",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 2875,
+"region": "글로벌",
+"status": "종결(10월)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d035"
+},
+{
+"date": "2026-08-28",
+"buyer": "Genentech",
+"target": "DualityBio",
+"type": "라이선스",
+"asset": "DUPAC 신규 페이로드 ADC",
+"area": "항암",
+"stage": "탐색",
+"upfront": 45,
+"total": 1045,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d036"
+},
+{
+"date": "2026-08-25",
+"buyer": "Sentivera",
+"target": "Haisco",
+"type": "라이선스",
+"asset": "2형 염증 저분자",
+"area": "면역·염증",
+"stage": "전임상",
+"upfront": 75.89,
+"total": 1500,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d037"
+},
+{
+"date": "2026-08-10",
+"buyer": "Jazz",
+"target": "Actio Biosciences",
+"type": "M&A",
+"asset": "소아 뇌전증",
+"area": "신경·정신",
+"stage": "",
+"upfront": null,
+"total": 1320,
+"region": "글로벌",
+"status": "종결(9/15)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d038"
+},
+{
+"date": "2026-08-03",
+"buyer": "Pathos AI",
+"target": "Alphamab",
+"type": "라이선스",
+"asset": "JSKN016 TROP2×HER3 이중 ADC",
+"area": "항암",
+"stage": "중국 3상",
+"upfront": 125,
+"total": 2220,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "BioBucks",
+"u": "https://www.biobucks.co/biotech-bdl-tracker"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d039"
+},
+{
+"date": "2026-08",
+"buyer": "비공개",
+"target": "알테오젠",
+"type": "라이선스",
+"asset": "ALT-B4 SC 제형 전환",
+"area": "기타",
+"stage": "플랫폼",
+"upfront": null,
+"total": 365,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "비즈워치",
+"u": "https://news.bizwatch.co.kr/article/healthcare/2026/12/23/0040"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d040"
+},
+{
+"date": "2026-08",
+"buyer": "Genentech",
+"target": "한미약품",
+"type": "라이선스",
+"asset": "HM17321 근육 보존형 비만",
+"area": "대사·비만",
+"stage": "1상",
+"upfront": 190,
+"total": 2305,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "비즈워치",
+"u": "https://news.bizwatch.co.kr/article/healthcare/2026/12/23/0040"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d041"
+},
+{
+"date": "2026-08",
+"buyer": "Tolerance Bio",
+"target": "네오이뮨텍",
+"type": "라이선스",
+"asset": "NT-I7 흉선 기능부전",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 260,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d042"
+},
+{
+"date": "2026-08",
+"buyer": "Hansoh",
+"target": "올릭스",
+"type": "라이선스",
+"asset": "siRNA 2종",
+"area": "기타",
+"stage": "",
+"upfront": null,
+"total": null,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d043"
+},
+{
+"date": "2026-07-27",
+"buyer": "argenx",
+"target": "Forte Biosciences",
+"type": "M&A",
+"asset": "백반증·셀리악",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 2200,
+"region": "글로벌",
+"status": "종결(8/27)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d044"
+},
+{
+"date": "2026-07-16",
+"buyer": "Eli Lilly",
+"target": "AtaiBeckley",
+"type": "M&A",
+"asset": "우울증",
+"area": "신경·정신",
+"stage": "",
+"upfront": null,
+"total": 3800,
+"region": "글로벌",
+"status": "종결(9/11)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d045"
+},
+{
+"date": "2026-07-14",
+"buyer": "AstraZeneca",
+"target": "Dizal",
+"type": "라이선스",
+"asset": "sunvozertinib EGFR ex20",
+"area": "항암",
+"stage": "승인",
+"upfront": 600,
+"total": 1500,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d046"
+},
+{
+"date": "2026-07-14",
+"buyer": "Avere Therapeutics",
+"target": "Hansoh",
+"type": "라이선스",
+"asset": "HS-20118 경구 IL-23R 펩타이드",
+"area": "면역·염증",
+"stage": "1b상",
+"upfront": 120,
+"total": 2300,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "BioBucks",
+"u": "https://www.biobucks.co/biotech-bdl-tracker"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d047"
+},
+{
+"date": "2026-07-14",
+"buyer": "Spero Therapeutics",
+"target": "Innovent",
+"type": "라이선스",
+"asset": "IBI355 항CD40L",
+"area": "면역·염증",
+"stage": "2상 준비",
+"upfront": 35,
+"total": 1100,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d048"
+},
+{
+"date": "2026-07-08",
+"buyer": "AstraZeneca",
+"target": "Sino Biopharm(CTTQ)",
+"type": "라이선스",
+"asset": "TQC3721 흡입 PDE3/4(COPD)",
+"area": "호흡기",
+"stage": "중국 3상",
+"upfront": 200,
+"total": 2100,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "BioBucks",
+"u": "https://www.biobucks.co/biotech-bdl-tracker"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d049"
+},
+{
+"date": "2026-07-06",
+"buyer": "Vertex",
+"target": "Crinetics Pharmaceuticals",
+"type": "M&A",
+"asset": "말단비대증·CAH",
+"area": "희귀질환",
+"stage": "",
+"upfront": null,
+"total": 10000,
+"region": "글로벌",
+"status": "종결(9/1)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d050"
+},
+{
+"date": "2026-07-06",
+"buyer": "Novartis",
+"target": "Myricx Bio",
+"type": "M&A",
+"asset": "ADC(고형암)",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 1500,
+"region": "글로벌",
+"status": "종결(8/28)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d051"
+},
+{
+"date": "2026-07-02",
+"buyer": "AstraZeneca",
+"target": "CSPC",
+"type": "라이선스",
+"asset": "신장 표적 siRNA 2종",
+"area": "심혈관·신장",
+"stage": "전임상",
+"upfront": 30,
+"total": 1770,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d052"
+},
+{
+"date": "2026-06-30",
+"buyer": "Boulevard Bio",
+"target": "METiS TechBio",
+"type": "라이선스",
+"asset": "MTS-128 삼중 TCE",
+"area": "항암",
+"stage": "",
+"upfront": 20,
+"total": 1620,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d053"
+},
+{
+"date": "2026-06-29",
+"buyer": "Ipsen",
+"target": "Kartos Therapeutics",
+"type": "M&A",
+"asset": "골수섬유증",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 1750,
+"region": "글로벌",
+"status": "종결(8/21)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d054"
+},
+{
+"date": "2026-06-24",
+"buyer": "Eli Lilly",
+"target": "Abbisko",
+"type": "라이선스",
+"asset": "공동연구",
+"area": "기타",
+"stage": "탐색",
+"upfront": null,
+"total": 1900,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d055"
+},
+{
+"date": "2026-06-23",
+"buyer": "Serapha Bio",
+"target": "YolTech",
+"type": "라이선스",
+"asset": "YOLT-202 염기교정(AATD)",
+"area": "희귀질환",
+"stage": "초기 임상",
+"upfront": null,
+"total": 2000,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d056"
+},
+{
+"date": "2026-06-22",
+"buyer": "AbbVie",
+"target": "Apogee Therapeutics",
+"type": "M&A",
+"asset": "IL-13 항체(아토피)",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 10900,
+"region": "글로벌",
+"status": "종결(9/3)",
+"src": [
+{
+"t": "GeneOnline",
+"u": "https://www.geneonline.com/2026-biopharma-ma-trends-big-pharmas-130-billion-h1-deal-spree-nearly-tops-all-of-2025/"
+},
+{
+"t": "DealForma",
+"u": "https://dealforma.com/large-cap-biopharma-ma-h1-2026-review/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d057"
+},
+{
+"date": "2026-06-22",
+"buyer": "SK바이오팜",
+"target": "Insilico Medicine",
+"type": "라이선스",
+"asset": "CNS 신경면역 AI 저분자",
+"area": "신경·정신",
+"stage": "탐색",
+"upfront": 18,
+"total": 2500,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d058"
+},
+{
+"date": "2026-06-22",
+"buyer": "Nuvectis",
+"target": "Haisco",
+"type": "라이선스",
+"asset": "NXP100 Factor B / NXP200 BRAF",
+"area": "기타",
+"stage": "중국 신청",
+"upfront": 40,
+"total": 1460,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "Vision Life Sciences",
+"u": "https://visionlifesciences.com/insights/biotech-licensing-deal-tracker-2026"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d059"
+},
+{
+"date": "2026-06-17",
+"buyer": "Biogen",
+"target": "RayThera",
+"type": "M&A",
+"asset": "면역",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 1000,
+"region": "글로벌",
+"status": "종결(8/6)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d060"
+},
+{
+"date": "2026-06-09",
+"buyer": "GSK",
+"target": "Nuvalent",
+"type": "M&A",
+"asset": "ROS1·ALK(폐암)",
+"area": "항암",
+"stage": "허가 심사",
+"upfront": null,
+"total": 10600,
+"region": "글로벌",
+"status": "종결(7/15)",
+"src": [
+{
+"t": "GeneOnline",
+"u": "https://www.geneonline.com/2026-biopharma-ma-trends-big-pharmas-130-billion-h1-deal-spree-nearly-tops-all-of-2025/"
+},
+{
+"t": "DealForma",
+"u": "https://dealforma.com/large-cap-biopharma-ma-h1-2026-review/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d061"
+},
+{
+"date": "2026-06-08",
+"buyer": "Johnson & Johnson",
+"target": "FireflyBio",
+"type": "M&A",
+"asset": "DAC(분해제-항체 접합체)",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 1000,
+"region": "글로벌",
+"status": "종결(7/29)",
+"src": [
+{
+"t": "NJBIZ",
+"u": "https://njbiz.com/jnj-firefly-bio-1-billion-acquisition/"
+},
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d062"
+},
+{
+"date": "2026-06-08",
+"buyer": "Incyte",
+"target": "Vega Therapeutics",
+"type": "M&A",
+"asset": "폰빌레브란트병",
+"area": "희귀질환",
+"stage": "",
+"upfront": null,
+"total": 2000,
+"region": "글로벌",
+"status": "종결(7/6)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d063"
+},
+{
+"date": "2026-06-02",
+"buyer": "Travere",
+"target": "Everest Medicines",
+"type": "라이선스",
+"asset": "civorebrutinib BTK(신장)",
+"area": "심혈관·신장",
+"stage": "1/2상",
+"upfront": 112.5,
+"total": 1140,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "YAFO",
+"u": "https://biotochina.org/2026/07/02/2026-june-%E9%9B%85%E6%B3%95%E5%85%A8%E7%90%83%E7%94%9F%E7%89%A9%E5%8C%BB%E8%8D%AF%E4%BA%A4%E6%98%93%E6%9C%88%E6%8A%A5-yafo-global-biopharma-transactions-report/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d064"
+},
+{
+"date": "2026-06-01",
+"buyer": "Servier",
+"target": "Edgewise(근이영양증 사업)",
+"type": "M&A",
+"asset": "sevasemten",
+"area": "희귀질환",
+"stage": "",
+"upfront": null,
+"total": 2650,
+"region": "글로벌",
+"status": "종결(7/13)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d065"
+},
+{
+"date": "2026-06-01",
+"buyer": "Eli Lilly",
+"target": "Haisco",
+"type": "라이선스",
+"asset": "최대 5개 프로그램",
+"area": "기타",
+"stage": "탐색",
+"upfront": 87,
+"total": 3050,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d066"
+},
+{
+"date": "2026-06-01",
+"buyer": "Ajax Pharmaceuticals",
+"target": "오스코텍",
+"type": "라이선스",
+"asset": "차세대 SYK 저해제",
+"area": "면역·염증",
+"stage": "",
+"upfront": 25,
+"total": null,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디파나",
+"u": "https://www.medipana.com/news/articleView.html?idxno=423454"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d067"
+},
+{
+"date": "2026-05-28",
+"buyer": "Pfizer",
+"target": "Innovent",
+"type": "라이선스",
+"asset": "ADC·다중특이 항체 12종",
+"area": "항암",
+"stage": "초기",
+"upfront": 650,
+"total": 10500,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "YAFO",
+"u": "https://biotochina.org/2026/06/02/2026-may-%E9%9B%85%E6%B3%95%E5%85%A8%E7%90%83%E7%94%9F%E7%89%A9%E5%8C%BB%E8%8D%AF%E4%BA%A4%E6%98%93%E6%9C%88%E6%8A%A5-yafo-global-biopharma-transactions-report/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d068"
+},
+{
+"date": "2026-05-26",
+"buyer": "Eli Lilly",
+"target": "Curevo",
+"type": "M&A",
+"asset": "대상포진 백신",
+"area": "감염·백신",
+"stage": "",
+"upfront": null,
+"total": 1500,
+"region": "글로벌",
+"status": "종결(7월)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d069"
+},
+{
+"date": "2026-05-26",
+"buyer": "Eli Lilly",
+"target": "Vaccine Company",
+"type": "M&A",
+"asset": "EBV 백신",
+"area": "감염·백신",
+"stage": "",
+"upfront": null,
+"total": 1550,
+"region": "글로벌",
+"status": "종결(7월)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d070"
+},
+{
+"date": "2026-05-22",
+"buyer": "CVC·GBL",
+"target": "Recordati",
+"type": "M&A",
+"asset": "희귀·스페셜티",
+"area": "희귀질환",
+"stage": "상업화",
+"upfront": null,
+"total": 12400,
+"region": "글로벌",
+"status": "종결(11/24 상장폐지)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+},
+{
+"t": "BioBucks",
+"u": "https://www.biobucks.co/biotech-ma-tracker"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d071"
+},
+{
+"date": "2026-05-12",
+"buyer": "Bristol Myers Squibb",
+"target": "Hengrui",
+"type": "라이선스",
+"asset": "항암·혈액 4종 + 공동 발굴",
+"area": "항암",
+"stage": "초기",
+"upfront": 600,
+"total": 15200,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "Vision Life Sciences",
+"u": "https://visionlifesciences.com/insights/biotech-licensing-deal-tracker-2026"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d072"
+},
+{
+"date": "2026-05-07",
+"buyer": "Angelini",
+"target": "Catalyst Pharmaceuticals",
+"type": "M&A",
+"asset": "희귀 신경질환",
+"area": "희귀질환",
+"stage": "상업화",
+"upfront": null,
+"total": 4100,
+"region": "글로벌",
+"status": "종결(7/15)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d073"
+},
+{
+"date": "2026-05-06",
+"buyer": "Bayer",
+"target": "Perfuse Therapeutics",
+"type": "M&A",
+"asset": "녹내장·망막병증",
+"area": "안과",
+"stage": "",
+"upfront": null,
+"total": 2450,
+"region": "글로벌",
+"status": "종결(6/16)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d074"
+},
+{
+"date": "2026-05-06",
+"buyer": "GSK",
+"target": "SiranBio",
+"type": "라이선스",
+"asset": "SA030 ALK7 siRNA",
+"area": "대사·비만",
+"stage": "1상",
+"upfront": 55,
+"total": 1060,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d075"
+},
+{
+"date": "2026-05-04",
+"buyer": "UCB",
+"target": "Candid Therapeutics",
+"type": "M&A",
+"asset": "T세포 연결 항체(자가면역)",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 2200,
+"region": "글로벌",
+"status": "종결(6/17)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d076"
+},
+{
+"date": "2026-05-01",
+"buyer": "ARCHIMED",
+"target": "Esperion Therapeutics",
+"type": "M&A",
+"asset": "콜레스테롤 저하",
+"area": "심혈관·신장",
+"stage": "상업화",
+"upfront": null,
+"total": 1100,
+"region": "글로벌",
+"status": "종결(7/13)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d077"
+},
+{
+"date": "2026-05",
+"buyer": "Fosun Pharma",
+"target": "아리바이오",
+"type": "라이선스",
+"asset": "AR1001 경구 알츠하이머",
+"area": "신경·정신",
+"stage": "3상",
+"upfront": 140,
+"total": 4740,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "메디파나",
+"u": "https://www.medipana.com/news/articleView.html?idxno=423454"
+}
+],
+"chk": "v2",
+"note": "5월 옵션 계약 → 12/22 본계약. 선급금은 옵션료 포함 약 1.4억$",
+"id": "d078"
+},
+{
+"date": "2026-05",
+"buyer": "Eli Lilly",
+"target": "한미약품",
+"type": "라이선스",
+"asset": "소네페글루타이드(단장증후군)",
+"area": "희귀질환",
+"stage": "",
+"upfront": 75,
+"total": 1260,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "비즈워치",
+"u": "https://news.bizwatch.co.kr/article/healthcare/2026/12/23/0040"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d079"
+},
+{
+"date": "2026-05",
+"buyer": "Memento Medicine",
+"target": "큐라클·맵틱스",
+"type": "라이선스",
+"asset": "MT-103 망막질환",
+"area": "안과",
+"stage": "",
+"upfront": 8,
+"total": 1077.75,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "메디파나",
+"u": "https://www.medipana.com/news/articleView.html?idxno=423454"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d080"
+},
+{
+"date": "2026-04-29",
+"buyer": "Chiesi",
+"target": "KalVista Pharmaceuticals",
+"type": "M&A",
+"asset": "유전성 혈관부종",
+"area": "희귀질환",
+"stage": "상업화",
+"upfront": null,
+"total": 1900,
+"region": "글로벌",
+"status": "종결(6/11)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d081"
+},
+{
+"date": "2026-04-27",
+"buyer": "Eli Lilly",
+"target": "Ajax Therapeutics",
+"type": "M&A",
+"asset": "JAK2(골수섬유증)",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 2300,
+"region": "글로벌",
+"status": "종결(6월)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d082"
+},
+{
+"date": "2026-04-26",
+"buyer": "Sun Pharma",
+"target": "Organon",
+"type": "M&A",
+"asset": "여성건강·바이오시밀러",
+"area": "기타",
+"stage": "상업화",
+"upfront": null,
+"total": 11750,
+"region": "글로벌",
+"status": "종결(12/11)",
+"src": [
+{
+"t": "BioSpace",
+"u": "https://www.biospace.com/business/the-year-in-biopharma-m-a-when-sanofi-broke-the-megadeal-floodgate"
+},
+{
+"t": "GeneOnline",
+"u": "https://www.geneonline.com/2026-biopharma-ma-trends-big-pharmas-130-billion-h1-deal-spree-nearly-tops-all-of-2025/"
+}
+],
+"chk": "warn",
+"note": "BioSpace 126억$ vs GeneOnline·LSD 117.5억$(EV) — 집계 기준 차이",
+"id": "d083"
+},
+{
+"date": "2026-04-22",
+"buyer": "Amneal",
+"target": "Kashiv BioSciences",
+"type": "M&A",
+"asset": "바이오시밀러",
+"area": "기타",
+"stage": "",
+"upfront": null,
+"total": 1100,
+"region": "글로벌",
+"status": "종결(8/10)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d084"
+},
+{
+"date": "2026-04-20",
+"buyer": "Eli Lilly",
+"target": "Kelonia Therapeutics",
+"type": "M&A",
+"asset": "in vivo CAR-T(골수종)",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 7000,
+"region": "글로벌",
+"status": "종결(6/25)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d085"
+},
+{
+"date": "2026-04-17",
+"buyer": "UCB",
+"target": "Neurona Therapeutics",
+"type": "M&A",
+"asset": "뇌전증 세포치료",
+"area": "신경·정신",
+"stage": "",
+"upfront": null,
+"total": 1150,
+"region": "글로벌",
+"status": "종결(6/2)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d086"
+},
+{
+"date": "2026-04-07",
+"buyer": "Gilead",
+"target": "Tubulis",
+"type": "M&A",
+"asset": "ADC(난소·폐암)",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 5000,
+"region": "글로벌",
+"status": "종결(5/21)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d087"
+},
+{
+"date": "2026-04-06",
+"buyer": "Neurocrine",
+"target": "Soleno Therapeutics",
+"type": "M&A",
+"asset": "프라더-윌리 증후군",
+"area": "희귀질환",
+"stage": "",
+"upfront": null,
+"total": 2900,
+"region": "글로벌",
+"status": "종결(5/18)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d088"
+},
+{
+"date": "2026-03-31",
+"buyer": "Biogen",
+"target": "Apellis Pharmaceuticals",
+"type": "M&A",
+"asset": "보체(안과·신장)",
+"area": "안과",
+"stage": "",
+"upfront": null,
+"total": 5600,
+"region": "글로벌",
+"status": "종결(5/14)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d089"
+},
+{
+"date": "2026-03-31",
+"buyer": "Eli Lilly",
+"target": "Centessa Pharmaceuticals",
+"type": "M&A",
+"asset": "오렉신 작용제(기면증)",
+"area": "신경·정신",
+"stage": "",
+"upfront": null,
+"total": 7800,
+"region": "글로벌",
+"status": "종결(6/24)",
+"src": [
+{
+"t": "BioSpace",
+"u": "https://www.biospace.com/business/the-year-in-biopharma-m-a-when-sanofi-broke-the-megadeal-floodgate"
+},
+{
+"t": "DealForma",
+"u": "https://dealforma.com/large-cap-biopharma-ma-h1-2026-review/"
+}
+],
+"chk": "warn",
+"note": "BioSpace 81.3억$ vs LSD·DealForma 78억$(CVR 포함 여부)",
+"id": "d090"
+},
+{
+"date": "2026-03-29",
+"buyer": "Eli Lilly",
+"target": "Insilico Medicine",
+"type": "라이선스",
+"asset": "경구 전임상 포트폴리오",
+"area": "기타",
+"stage": "전임상",
+"upfront": 115,
+"total": 2750,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d091"
+},
+{
+"date": "2026-03-27",
+"buyer": "Novartis",
+"target": "Excellergy",
+"type": "M&A",
+"asset": "항IgE(알레르기)",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 2000,
+"region": "글로벌",
+"status": "종결(6/24)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d092"
+},
+{
+"date": "2026-03-27",
+"buyer": "Otsuka",
+"target": "Transcend Therapeutics",
+"type": "M&A",
+"asset": "메틸론(PTSD)",
+"area": "신경·정신",
+"stage": "",
+"upfront": null,
+"total": 1225,
+"region": "글로벌",
+"status": "종결(6/12)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d093"
+},
+{
+"date": "2026-03-25",
+"buyer": "Merck & Co",
+"target": "Terns Pharmaceuticals",
+"type": "M&A",
+"asset": "만성골수성백혈병",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 6700,
+"region": "글로벌",
+"status": "종결(5/5)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d094"
+},
+{
+"date": "2026-03-23",
+"buyer": "Gilead·Lakefront",
+"target": "Ouro Medicines",
+"type": "M&A",
+"asset": "T세포 연결 항체(자가면역)",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 2175,
+"region": "글로벌",
+"status": "종결(6/4)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d095"
+},
+{
+"date": "2026-03-20",
+"buyer": "Novartis",
+"target": "Pikavation Therapeutics",
+"type": "M&A",
+"asset": "PI3Kα(유방암)",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 3000,
+"region": "글로벌",
+"status": "종결(5월)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d096"
+},
+{
+"date": "2026-03-06",
+"buyer": "Servier",
+"target": "Day One Biopharmaceuticals",
+"type": "M&A",
+"asset": "소아 교모종",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 2500,
+"region": "글로벌",
+"status": "종결(4/23)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d097"
+},
+{
+"date": "2026-03-04",
+"buyer": "Sanofi",
+"target": "Sino Biopharm(CTTQ)",
+"type": "라이선스",
+"asset": "rovadicitinib JAK/ROCK",
+"area": "항암",
+"stage": "중국 승인",
+"upfront": 135,
+"total": 1530,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d098"
+},
+{
+"date": "2026-03-03",
+"buyer": "UCB",
+"target": "Antengene",
+"type": "라이선스",
+"asset": "ATG-201 CD19×CD3 TCE",
+"area": "면역·염증",
+"stage": "전임상",
+"upfront": 60,
+"total": 1180,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d099"
+},
+{
+"date": "2026-03",
+"buyer": "Biogen",
+"target": "알테오젠",
+"type": "라이선스",
+"asset": "ALT-B4 SC 제형 전환",
+"area": "기타",
+"stage": "플랫폼",
+"upfront": null,
+"total": 579,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "비즈워치",
+"u": "https://news.bizwatch.co.kr/article/healthcare/2026/12/23/0040"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d100"
+},
+{
+"date": "2026-02-24",
+"buyer": "Solstice Oncology",
+"target": "Harbour BioMed",
+"type": "라이선스",
+"asset": "porustobart 항CTLA-4",
+"area": "항암",
+"stage": "2상",
+"upfront": 105,
+"total": 1200,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d101"
+},
+{
+"date": "2026-02-24",
+"buyer": "GSK",
+"target": "Frontier Biotechnologies",
+"type": "라이선스",
+"asset": "siRNA 2종",
+"area": "심혈관·신장",
+"stage": "전임상",
+"upfront": 40,
+"total": 1000,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d102"
+},
+{
+"date": "2026-02-23",
+"buyer": "Gilead",
+"target": "Arcellx",
+"type": "M&A",
+"asset": "CAR-T(다발골수종)",
+"area": "항암",
+"stage": "",
+"upfront": null,
+"total": 7800,
+"region": "글로벌",
+"status": "종결(4/28)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+},
+{
+"t": "DealForma",
+"u": "https://dealforma.com/large-cap-biopharma-ma-h1-2026-review/"
+}
+],
+"chk": "warn",
+"note": "LSD 78억$+CVR vs DealForma 82억$",
+"id": "d103"
+},
+{
+"date": "2026-02-13",
+"buyer": "Gilead",
+"target": "Genhouse Bio",
+"type": "라이선스",
+"asset": "GH31 MAT2A 저해제",
+"area": "항암",
+"stage": "IND",
+"upfront": 80,
+"total": 1530,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d104"
+},
+{
+"date": "2026-02-11",
+"buyer": "Madrigal",
+"target": "Ribo Life Science",
+"type": "라이선스",
+"asset": "siRNA 6종(MASH)",
+"area": "대사·비만",
+"stage": "전임상",
+"upfront": 60,
+"total": 4460,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d105"
+},
+{
+"date": "2026-02-09",
+"buyer": "Eli Lilly",
+"target": "Orna Therapeutics",
+"type": "M&A",
+"asset": "in vivo CAR-T(자가면역)",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 2400,
+"region": "글로벌",
+"status": "종결(5월)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d106"
+},
+{
+"date": "2026-02-08",
+"buyer": "Eli Lilly",
+"target": "Innovent",
+"type": "라이선스",
+"asset": "항체 기반 프로그램",
+"area": "항암",
+"stage": "탐색",
+"upfront": 350,
+"total": 8850,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "Vision Life Sciences",
+"u": "https://visionlifesciences.com/insights/biotech-licensing-deal-tracker-2026"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d107"
+},
+{
+"date": "2026-02-02",
+"buyer": "Genentech",
+"target": "SanegeneBio",
+"type": "라이선스",
+"asset": "RNAi 프로그램",
+"area": "심혈관·신장",
+"stage": "",
+"upfront": 200,
+"total": 1700,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d108"
+},
+{
+"date": "2026-01-30",
+"buyer": "AstraZeneca",
+"target": "CSPC",
+"type": "라이선스",
+"asset": "장기지속 펩타이드 8종(GLP-1R/GIPR 등)",
+"area": "대사·비만",
+"stage": "전임상~1상",
+"upfront": 1200,
+"total": 18500,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "YAFO",
+"u": "https://biotochina.org/2026/11/13/vol-105-2026-yafo-weekly-global-wrap-up-report-%E9%9B%85%E6%B3%95%E5%85%A8%E7%90%83%E7%94%9F%E7%89%A9%E5%8C%BB%E8%8D%AF%E4%BA%A4%E6%98%93%E5%91%A8%E6%8A%A5/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d109"
+},
+{
+"date": "2026-01-27",
+"buyer": "Boehringer Ingelheim",
+"target": "Simcere",
+"type": "라이선스",
+"asset": "SIM0709 TL1A×IL-23p19",
+"area": "면역·염증",
+"stage": "전임상",
+"upfront": 50,
+"total": 1260,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d110"
+},
+{
+"date": "2026-01-20",
+"buyer": "GSK",
+"target": "RAPT Therapeutics",
+"type": "M&A",
+"asset": "항IgE 항체(식품 알레르기)",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 2200,
+"region": "글로벌",
+"status": "종결(3/3)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d111"
+},
+{
+"date": "2026-01-12",
+"buyer": "AbbVie",
+"target": "RemeGen",
+"type": "라이선스",
+"asset": "RC148 PD-1×VEGF 이중항체",
+"area": "항암",
+"stage": "1b상",
+"upfront": 650,
+"total": 5600,
+"region": "중국→",
+"status": "계약",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/china-out-licensing-deals-2026-the-billion-dollar-tracker/"
+},
+{
+"t": "YAFO",
+"u": "https://biotochina.org/2026/06/02/2026-may-%E9%9B%85%E6%B3%95%E5%85%A8%E7%90%83%E7%94%9F%E7%89%A9%E5%8C%BB%E8%8D%AF%E4%BA%A4%E6%98%93%E6%9C%88%E6%8A%A5-yafo-global-biopharma-transactions-report/"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d112"
+},
+{
+"date": "2026-01-07",
+"buyer": "Eli Lilly",
+"target": "Ventyx Biosciences",
+"type": "M&A",
+"asset": "NLRP3 저해제",
+"area": "면역·염증",
+"stage": "",
+"upfront": null,
+"total": 1200,
+"region": "글로벌",
+"status": "종결(3/4)",
+"src": [
+{
+"t": "Life Science Daily",
+"u": "https://lifesciencedaily.news/biotech-ma-2026-every-1b-deal-so-far-and-what-is-driving-them/"
+}
+],
+"chk": "v1",
+"note": "",
+"id": "d113"
+},
+{
+"date": "2026-01",
+"buyer": "Tesaro(GSK)",
+"target": "알테오젠",
+"type": "라이선스",
+"asset": "ALT-B4 SC 제형 전환",
+"area": "기타",
+"stage": "플랫폼",
+"upfront": null,
+"total": 285,
+"region": "한국→",
+"status": "계약",
+"src": [
+{
+"t": "메디게이트",
+"u": "https://www.medigatenews.com/news/1768640508"
+},
+{
+"t": "비즈워치",
+"u": "https://news.bizwatch.co.kr/article/healthcare/2026/12/23/0040"
+}
+],
+"chk": "v2",
+"note": "",
+"id": "d114"
+}
+]

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>바이오 딜·임상 트래커</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="2026년 1월 이후 글로벌 바이오파마 M&amp;A·라이선스 딜(10억$+), 중국·한국 기술수출, FDA PDUFA 일정, 3상 데이터 발표·학회 캘린더, 임상 결과를 매일 08시(KST) 갱신하는 트래커. 출처별 검증 칩과 업데이트 로그 포함.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: 최근 동향 → 딜 → 캘린더 → 결과 → 국내 → 로그. 데이터는 data/*.json fetch. 잉크 블루 액센트. Prior layout: 고정 헤더 + KPI 스트립 + 해시 라우팅 탭(임상/경제성/신장/타임라인·딜/커버리지/검증). 수치는 Mono, 검증상태는 칩으로 인코딩 */
+:root{
+  --bg:#f4f5f8; --panel:#ffffff; --panel2:#ebeef5; --fg:#151a2b; --muted:#5a6276; --line:#d7dbe6;
+  --accent:#33479c; --accent-soft:#e3e7f6; --ink2:#3e465c;
+  --good:#2b7a4b; --good-soft:#dcefe3; --warn:#9a6a12; --warn-soft:#f6ead2; --bad:#a83636; --bad-soft:#f6dede;
+  --s1:#33479c; --s2:#2f8a6e; --s3:#8a9aa0; --s4:#c47a2a;
+  --sans:"IBM Plex Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e111b; --panel:#151a27; --panel2:#1c2232; --fg:#e4e7f0; --muted:#969db2; --line:#2a3146;
+  --accent:#97a8f2; --accent-soft:#1f2750; --ink2:#bcc2d3;
+  --good:#6cc28e; --good-soft:#173527; --warn:#e0b45c; --warn-soft:#3a2f17; --bad:#ec8a8a; --bad-soft:#3d1f1f;
+  --s1:#97a8f2; --s2:#6cc7a6; --s3:#6f8287; --s4:#e3a066; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e111b; --panel:#151a27; --panel2:#1c2232; --fg:#e4e7f0; --muted:#969db2; --line:#2a3146;
+  --accent:#97a8f2; --accent-soft:#1f2750; --ink2:#bcc2d3;
+  --good:#6cc28e; --good-soft:#173527; --warn:#e0b45c; --warn-soft:#3a2f17; --bad:#ec8a8a; --bad-soft:#3d1f1f;
+  --s1:#97a8f2; --s2:#6cc7a6; --s3:#6f8287; --s4:#e3a066; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:14px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--panel)}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{background:var(--panel);border-bottom:1px solid var(--line)}
+header.top .wrap{padding-block:18px 0}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:22px;margin:4px 0 2px;font-weight:700;text-wrap:balance}
+.sub{color:var(--muted);font-size:13px;max-width:80ch}
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--panel);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.tabs a{flex:none;padding:11px 14px;color:var(--muted);text-decoration:none;font-weight:500;border-bottom:2px solid transparent;font-size:13.5px}
+nav.tabs a:hover{color:var(--fg)}
+nav.tabs a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+nav.tabs a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main .wrap{padding-block:18px 48px;display:grid;gap:18px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.kpi .k{font-size:12px;color:var(--muted)}
+.kpi .v{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:12px;color:var(--ink2)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+section.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px;min-width:0}
+section.panel>h2{font-size:15px;margin:0 0 2px;font-weight:600;text-wrap:balance}
+.cap{color:var(--muted);font-size:12px;margin:0 0 12px}
+.src{color:var(--muted);font-size:11.5px;margin-top:10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:12.8px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:11.5px;letter-spacing:.02em;background:var(--panel2);white-space:nowrap}
+td.n,th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hl td{background:var(--accent-soft)}
+.chip{display:inline-block;font-family:var(--mono);font-size:10.5px;font-weight:500;padding:1px 6px;border-radius:3px;white-space:nowrap;vertical-align:1px}
+.c-v2{background:var(--good-soft);color:var(--good)}
+.c-v1{background:var(--accent-soft);color:var(--accent)}
+.c-rpt{background:var(--panel2);color:var(--muted)}
+.c-fix{background:var(--bad-soft);color:var(--bad)}
+.c-warn{background:var(--warn-soft);color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:12px;color:var(--muted);align-items:center}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg text{font-family:var(--sans)}
+svg .mono{font-family:var(--mono)}
+.note{border-left:3px solid var(--warn);background:var(--warn-soft);padding:9px 12px;font-size:12.8px;border-radius:0 4px 4px 0}
+.note.bad{border-color:var(--bad);background:var(--bad-soft)}
+.note.good{border-color:var(--good);background:var(--good-soft)}
+.note b{font-weight:600}
+ul.tight{margin:6px 0 0;padding-left:18px}
+ul.tight li{margin:2px 0}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.filters button{font:inherit;font-size:12.5px;padding:4px 10px;border:1px solid var(--line);background:var(--panel);color:var(--ink2);border-radius:20px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
+.bar{height:8px;background:var(--s1);border-radius:2px;display:block}
+.tl{display:grid;gap:0}
+.tl-row{display:grid;grid-template-columns:96px 14px minmax(0,1fr);gap:10px;align-items:start}
+.tl-d{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:right;padding-top:6px}
+.tl-dot{position:relative;height:100%}
+.tl-dot::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:1px;background:var(--line)}
+.tl-dot i{position:absolute;left:2px;top:10px;width:9px;height:9px;border-radius:50%;background:var(--panel);border:2px solid var(--s3)}
+.tl-row.reg .tl-dot i{border-color:var(--accent);background:var(--accent)}
+.tl-row.gl .tl-dot i{border-color:var(--s2)}
+.tl-row.pay .tl-dot i{border-color:var(--s4)}
+.tl-row.deal .tl-dot i{border-color:var(--bad)}
+.tl-row.fut .tl-dot i{border-style:dashed}
+.tl-t{padding:5px 0 10px;font-size:13px;min-width:0}
+.tl-t .tag{font-size:10.5px;font-family:var(--mono);color:var(--muted);margin-right:6px}
+.cov{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cov h3{margin:0;font-size:15px}
+.cov .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-family:var(--mono);font-size:12.5px;margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.cov .meta span b{color:var(--muted);font-weight:400;font-family:var(--sans);margin-right:4px}
+.pill{font-size:11px;padding:2px 8px;border-radius:20px;font-weight:600}
+.p-buy{background:var(--good-soft);color:var(--good)}
+.p-nr{background:var(--panel2);color:var(--muted)}
+.up{color:var(--good)}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:12.8px}
+.kv dt{color:var(--muted)} .kv dd{margin:0}
+a{color:var(--accent)}
+[hidden]{display:none!important}
+@media (max-width:980px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.grid3{grid-template-columns:1fr}}
+@media (max-width:760px){.grid2,.cov{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.tl-row{grid-template-columns:74px 14px minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style>
+.hb{display:grid;gap:6px}
+.hb-r{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:12.8px}
+.hb-l{overflow-wrap:anywhere}
+.hb-t{height:10px;background:var(--panel2);border-radius:2px;overflow:hidden}
+.hb-b{display:block;height:100%;border-radius:2px}
+.hb-v{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:12px;text-align:right;white-space:nowrap}
+.mchart{overflow-x:auto;margin-top:8px}
+.mc{display:flex;align-items:flex-end;gap:6px;height:220px;border-bottom:1px solid var(--fg);padding-top:4px}
+.mc-c{flex:1;display:flex;flex-direction:column;align-items:center;height:100%;min-width:0;position:relative}
+.mc-b{flex:1;width:70%;display:flex;flex-direction:column;justify-content:flex-end}
+.mc-b span{display:block;width:100%;min-height:2px}
+.mc-v{font-family:var(--mono);font-size:11px;color:var(--ink2);height:16px}
+.mc-l{position:absolute;bottom:-20px;font-size:11.5px;color:var(--muted);white-space:nowrap}
+.mchart{padding-bottom:24px}
+.panel h3,.mh{font-size:14px;margin:14px 0 6px;font-weight:600}
+.mono{font-family:var(--mono)}
+.mut{color:var(--muted);font-size:11.5px}
+.nt{font-size:11.5px;color:var(--muted);margin-top:2px}
+.srcs{font-size:11.5px}
+td.cv{min-width:150px}
+th[data-s]::after{content:" ↕";color:var(--muted);font-weight:400}
+th[aria-sort="descending"]::after{content:" ↓";color:var(--accent)}
+th[aria-sort="ascending"]::after{content:" ↑";color:var(--accent)}
+.filters input{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:20px;background:var(--panel);color:var(--fg);min-width:0;width:220px;max-width:100%}
+.kd{font-size:11px;padding:1px 6px;border-radius:3px;white-space:nowrap}
+.k-p{background:var(--accent-soft);color:var(--accent)}.k-d{background:var(--warn-soft);color:var(--warn)}.k-c{background:var(--good-soft);color:var(--good)}
+.kv dd{overflow-wrap:anywhere}
+td.nw{white-space:nowrap}
+.desc{margin:0 0 12px;font-size:12.8px;line-height:1.6;color:var(--ink2);background:var(--panel2);border-radius:4px;padding:8px 12px}
+.desc b{display:inline-block;font-size:11px;font-family:var(--mono);color:var(--accent);margin-right:8px;letter-spacing:.04em}
+@media (max-width:600px){.hb-r{grid-template-columns:minmax(0,1fr) auto}.hb-t{grid-column:1/-1;order:3}.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
+</style>
+</head><body>
+<header class="top"><div class="wrap">
+  <div class="eyebrow">Global Biopharma Deal &amp; Clinical Tracker · 수집 범위 2026-01-01~ · 최종 업데이트 <span id="upd" class="mono">—</span> (매일 08:00 KST 갱신)</div>
+  <h1>바이오 딜·임상 트래커</h1>
+  <p class="sub">글로벌 M&amp;A·라이선스 딜, FDA 결정일(PDUFA)·데이터 발표·학회 일정, 주요 임상 결과를 한곳에 모은 페이지입니다. 금액 단위는 억 달러(1억$ = 1억 달러)이며, 총액은 선급금과 마일스톤을 합한 최대치입니다. 칩: <span class="chip c-v2">✓2+</span> 독립 출처 2곳 이상 일치 · <span class="chip c-v1">1차</span> 공시·트래커 등 출처 1곳 · <span class="chip c-warn">주의</span> 출처 간 수치 불일치</p>
+</div></header>
+
+<nav class="tabs" aria-label="섹션"><div class="wrap" id="tabs">
+  <a href="#now">최근 동향</a>
+  <a href="#deals">딜 트래커</a>
+  <a href="#calendar">임상·규제 캘린더</a>
+  <a href="#results">임상 결과</a>
+  <a href="#korea">국내 기술수출</a>
+  <a href="#log">검증·업데이트 로그</a>
+</div></nav>
+
+<main><div class="wrap">
+<div id="err" class="note bad" hidden></div>
+
+<!-- NOW -->
+<div data-view="now" class="view" style="display:grid;gap:18px">
+  <section class="panel">
+    <h2>연간 집계</h2>
+    <p class="desc"><b>도표 설명</b>언론·협회가 발표한 2026년 누적 집계입니다. 집계 주체마다 포함 범위(최소 금액, 옵션 계약 포함 여부, 통화 환산 기준)가 달라 값이 서로 다를 수 있으며, 아래 딜 트래커 표의 합계와도 일치하지 않습니다.</p>
+    <dl class="kv" id="agg"></dl>
+  </section>
+  <div class="grid2">
+    <section class="panel">
+      <h2>최근 30일 딜</h2>
+      <p class="desc"><b>도표 설명</b>최종 업데이트일 기준 직전 30일 동안 발표된 딜입니다. 총액이 큰 순서로 정렬했습니다. 전체 목록과 필터는 딜 트래커 탭에 있습니다.</p>
+      <div class="scroll"><table><thead><tr><th>발표일</th><th>인수·도입</th><th>대상·보유</th><th>유형</th><th class="n">총액</th><th>검증</th></tr></thead><tbody id="t-recent"></tbody></table></div>
+    </section>
+    <section class="panel">
+      <h2>향후 45일 일정</h2>
+      <p class="desc"><b>도표 설명</b>최종 업데이트일 이후 45일 안에 예정된 FDA 결정일(PDUFA), 데이터 발표, 학회입니다. 날짜가 월·분기 단위로만 공개된 항목은 해당 기간 첫날 기준으로 포함했습니다.</p>
+      <div class="scroll"><table><thead><tr><th>날짜</th><th>구분</th><th>회사·행사</th><th>약물·내용</th><th>검증</th></tr></thead><tbody id="t-soon"></tbody></table></div>
+    </section>
+  </div>
+  <section class="panel">
+    <h2>최근 임상 결과</h2>
+    <p class="desc"><b>도표 설명</b>최근 발표된 3상 톱라인 결과입니다. "충족/미충족"은 회사가 발표한 1차 평가변수 달성 여부를 그대로 옮긴 것입니다.</p>
+    <div class="scroll"><table><thead><tr><th>발표</th><th>회사</th><th>약물 · 시험</th><th>적응증</th><th>1차 평가변수</th><th>세부</th><th>검증</th></tr></thead><tbody id="t-rnow"></tbody></table></div>
+  </section>
+</div>
+
+<!-- DEALS -->
+<div data-view="deals" class="view" style="display:grid;gap:18px">
+  <section class="panel">
+    <h2>월별 딜 총액</h2>
+    <p class="desc"><b>도표 설명</b>수록된 딜(10억$ 이상 M&amp;A, 10억$ 이상 중국발 라이선스, 국내 기술수출 전체)의 총액을 발표 월별로 더한 막대입니다. 진한 색은 M&amp;A, 연한 색은 라이선스입니다. 총액은 마일스톤과 CVR을 포함한 최대치라 실제 지급액과 다릅니다. 11월의 큰 막대는 Sanofi–Insmed(410억$) 1건 영향입니다.</p>
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>M&amp;A</span><span><i class="sw" style="background:var(--s4)"></i>라이선스</span></div>
+    <div id="ch-month" class="mchart"></div>
+  </section>
+  <div class="grid2">
+    <section class="panel">
+      <h2>치료영역별 총액</h2>
+      <p class="desc"><b>도표 설명</b>수록된 딜을 치료영역으로 묶어 총액을 더했습니다. 괄호 안은 건수입니다. 영역은 대상 자산의 주 적응증 기준으로 분류했습니다.</p>
+      <div id="hb-area"></div>
+    </section>
+    <section class="panel">
+      <h2>인수·도입사별 건수</h2>
+      <p class="desc"><b>도표 설명</b>수록된 딜에서 인수자 또는 라이선스 도입자로 2건 이상 등장한 기업입니다. 막대 길이는 건수, 오른쪽 값은 건수와 총액 합계입니다.</p>
+      <div id="hb-buyer"></div>
+    </section>
+  </div>
+  <section class="panel">
+    <h2>라이선스 선급금 비중</h2>
+    <p class="desc"><b>도표 설명</b>총액 상위 15건 라이선스의 선급금(upfront)이 총액에서 차지하는 비율입니다. 선급금은 계약 시점에 확정 지급되는 금액이고, 나머지는 개발·허가·매출 단계에 따라 받는 조건부 금액입니다. 선급금이 공개되지 않은 딜은 제외했습니다.</p>
+    <div id="hb-up"></div>
+  </section>
+  <section class="panel">
+    <h2>전체 딜 목록</h2>
+    <p class="desc"><b>도표 설명</b>2026년 1월 이후 발표된 딜 전체입니다. 유형·지역·치료영역 버튼과 검색창으로 좁혀 볼 수 있고, 열 제목을 누르면 정렬됩니다. "지역"의 중국→, 한국→는 해당 국가 기업이 기술을 내보낸(out-licensing) 딜입니다. 각 행 끝의 링크가 출처입니다.</p>
+    <div class="filters" id="f-type"></div>
+    <div class="filters" id="f-reg"></div>
+    <div class="filters" id="f-area"></div>
+    <div class="filters"><input id="q" type="search" placeholder="기업·자산 검색" aria-label="검색"><span id="cnt" class="cap" style="margin:0;align-self:center"></span></div>
+    <div class="scroll"><table class="dt"><thead><tr>
+      <th data-s="date">발표일</th><th data-s="buyer">인수·도입</th><th data-s="target">대상·보유</th><th>유형</th><th>자산</th><th>영역</th><th>단계</th><th class="n" data-s="upfront">선급</th><th class="n" data-s="total">총액</th><th>상태</th><th>검증·출처</th></tr></thead><tbody id="t-deals"></tbody></table></div>
+    <div class="filters" style="margin-top:10px"><button type="button" id="more" hidden></button></div>
+  </section>
+</div>
+
+<!-- CALENDAR -->
+<div data-view="calendar" class="view" style="display:grid;gap:18px">
+  <section class="panel">
+    <h2>월별 일정 수</h2>
+    <p class="desc"><b>도표 설명</b>앞으로 예정된 이벤트를 월별·구분별로 센 막대입니다. PDUFA는 FDA가 허가 여부를 결정하기로 한 목표일, 데이터 발표는 회사가 공개를 예고한 임상 결과 시점, 학회는 주요 학회 개최일입니다. 분기 단위로 예고된 데이터 발표는 해당 분기의 첫 달에 셉니다.</p>
+    <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>PDUFA</span><span><i class="sw" style="background:var(--s4)"></i>데이터 발표</span><span><i class="sw" style="background:var(--s2)"></i>학회</span></div>
+    <div id="ch-ev" class="mchart"></div>
+  </section>
+  <section class="panel">
+    <h2>일정 목록</h2>
+    <p class="desc"><b>도표 설명</b>일정을 월별로 묶었습니다. 구분 버튼으로 좁혀 볼 수 있습니다. 일정은 회사 공시 기준이며 FDA 심사 연장(3개월)이나 조기 결정으로 바뀔 수 있습니다. 날짜가 비어 있는 항목은 회사가 월 단위로만 공개한 경우입니다.</p>
+    <div class="filters" id="f-ev"></div>
+    <div id="cal"></div>
+  </section>
+</div>
+
+<!-- RESULTS -->
+<div data-view="results" class="view" style="display:grid;gap:18px">
+  <section class="panel">
+    <h2>임상 결과 DB</h2>
+    <p class="desc"><b>도표 설명</b>수집 기간 중 발표된 주요 임상 결과입니다. "1차 평가변수"는 회사가 발표한 달성 여부(충족·미충족·혼재)를 그대로 옮겼고, "세부"에는 공개된 수치만 적었습니다. 혼재는 같은 약물의 복수 시험 중 일부만 충족한 경우입니다.</p>
+    <div class="filters" id="f-res"></div>
+    <div class="scroll"><table><thead><tr><th>발표</th><th>회사</th><th>약물</th><th>시험</th><th>적응증</th><th>단계</th><th>1차 평가변수</th><th>세부</th><th>검증·출처</th></tr></thead><tbody id="t-res"></tbody></table></div>
+  </section>
+</div>
+
+<!-- KOREA -->
+<div data-view="korea" class="view" style="display:grid;gap:18px">
+  <section class="panel">
+    <h2>국내 기술수출 집계</h2>
+    <p class="desc"><b>도표 설명</b>한국제약바이오협회와 언론이 집계한 2026년 국내 기업의 해외 기술수출 실적입니다. 협회는 원화, 메디게이트는 달러·유로로 집계해 환산 기준에 따라 합계가 다릅니다.</p>
+    <dl class="kv" id="agg-kr"></dl>
+  </section>
+  <div class="grid2">
+    <section class="panel">
+      <h2>기업별 계약 총액</h2>
+      <p class="desc"><b>도표 설명</b>규모가 공개된 국내 기술수출 계약을 국내 기업별로 더한 값(억$)입니다. 괄호 안은 건수입니다. 알테오젠은 같은 플랫폼(ALT-B4)을 4개 회사에 이전했습니다.</p>
+      <div id="hb-kr"></div>
+    </section>
+    <section class="panel">
+      <h2>계약별 선급금 비중</h2>
+      <p class="desc"><b>도표 설명</b>선급금이 공개된 국내 계약의 선급금/총액 비율입니다. 바이오마린 계약의 선급금은 기사에 나온 비율(14.7%)로 역산한 추정치입니다.</p>
+      <div id="hb-krup"></div>
+    </section>
+  </div>
+  <section class="panel">
+    <h2>국내 기술수출 목록</h2>
+    <p class="desc"><b>도표 설명</b>언론 보도로 확인한 2026년 국내 기술수출 계약입니다. 협회 집계 17건 중 기사에서 건별 내용이 확인된 계약만 수록했습니다. 날짜가 월까지만 있는 항목은 기사에 일자가 없는 경우입니다.</p>
+    <div class="scroll"><table><thead><tr><th>계약</th><th>국내 기업</th><th>상대 기업</th><th>물질·플랫폼</th><th>영역</th><th class="n">선급</th><th class="n">총액</th><th>비고</th><th>검증·출처</th></tr></thead><tbody id="t-kr"></tbody></table></div>
+  </section>
+</div>
+
+<!-- LOG -->
+<div data-view="log" class="view" style="display:grid;gap:18px">
+  <div class="grid2">
+    <section class="panel">
+      <h2>검증 상태 분포</h2>
+      <p class="desc"><b>도표 설명</b>수록 항목 전체의 검증 칩 분포입니다. ✓2+는 독립 출처 2곳 이상에서 금액·날짜가 일치한 항목, 1차는 트래커·공시·기사 1곳에서 확인한 항목, 주의는 출처끼리 수치가 다른 항목입니다.</p>
+      <div id="hb-chk"></div>
+    </section>
+    <section class="panel">
+      <h2>수록 기준</h2>
+      <p class="desc"><b>도표 설명</b>이 페이지가 어떤 딜과 일정을 담는지 정한 기준입니다.</p>
+      <ul class="tight" id="notes"></ul>
+    </section>
+  </div>
+  <section class="panel">
+    <h2>출처 간 불일치 항목</h2>
+    <p class="desc"><b>도표 설명</b>같은 딜이나 집계에 대해 출처마다 다른 숫자를 제시한 항목입니다. 표에는 앞쪽 출처의 값을 쓰고, 다른 출처의 값을 함께 적었습니다.</p>
+    <div class="scroll"><table><thead><tr><th>항목</th><th>내용</th><th>출처</th></tr></thead><tbody id="t-warn"></tbody></table></div>
+  </section>
+  <section class="panel">
+    <h2>업데이트 로그</h2>
+    <p class="desc"><b>도표 설명</b>매일 08:00(KST) 자동 갱신과 수동 보강 때 추가·수정된 내용입니다. 최신 기록이 위에 있습니다.</p>
+    <div class="scroll"><table><thead><tr><th>날짜</th><th>구분</th><th>내용</th></tr></thead><tbody id="t-log"></tbody></table></div>
+  </section>
+</div>
+
+</div></main>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CHK={v2:'<span class="chip c-v2">✓2+</span>',v1:'<span class="chip c-v1">1차</span>',warn:'<span class="chip c-warn">주의</span>',fix:'<span class="chip c-fix">정정</span>'};
+const money=v=>v==null?'<span class="mut">–</span>':(v/100).toLocaleString("ko-KR",{maximumFractionDigits:v<1000?2:1})+"억$";
+const srcl=a=>(a||[]).map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(" · ");
+const cv=(x)=>`${CHK[x.chk]||""} <span class="srcs">${srcl(x.src)}</span>${x.note?`<div class="nt">${esc(x.note)}</div>`:""}`;
+function hbar(el,rows,o){o=o||{};const mx=o.max||Math.max(1,...rows.map(r=>r[1]||0));
+  el.innerHTML='<div class="hb">'+rows.map(r=>`<div class="hb-r"><span class="hb-l">${r[0]}</span><span class="hb-t"><span class="hb-b" style="width:${((r[1]||0)/mx*100).toFixed(1)}%;background:${r[2]||"var(--s1)"}"></span></span><span class="hb-v">${r[3]}</span></div>`).join("")+'</div>';}
+function cols(el,cats,series,f){ // stacked columns
+  const tot=cats.map((_,i)=>series.reduce((a,s)=>a+(s.data[i]||0),0));const mx=Math.max(1,...tot);
+  el.innerHTML=`<div class="mc" style="min-width:${cats.length*52}px">${cats.map((c,i)=>`<div class="mc-c"><span class="mc-v">${tot[i]?f(tot[i]):""}</span><div class="mc-b">${series.map(s=>s.data[i]?`<span style="height:${(s.data[i]/mx*100).toFixed(2)}%;background:${s.color}" title="${esc(s.name)} ${f(s.data[i])}"></span>`:"").reverse().join("")}</div><span class="mc-l">${c}</span></div>`).join("")}</div>`;}
+function filt(el,opts,cur,cb){el.innerHTML=opts.map(o=>`<button type="button" data-k="${esc(o)}" aria-pressed="${o===cur}">${esc(o)}</button>`).join("");
+  el.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{el.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));cb(b.dataset.k);}));}
+const addDays=(d,n)=>{const t=new Date(d+"T00:00:00Z");t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10);};
+const evStart=d=>{if(/^\d{4}-Q\d$/.test(d)){const q=+d.slice(-1);return d.slice(0,4)+"-"+String(q*3-2).padStart(2,"0")+"-01";}
+  if(/^\d{4}-H\d$/.test(d))return d.slice(0,4)+(d.endsWith("1")?"-01-01":"-07-01");if(/^\d{4}-\d{2}$/.test(d))return d+"-01";return d;};
+const OUT={"충족":"c-v2","미충족":"c-fix","혼재":"c-warn"};
+const outc=o=>`<span class="chip ${OUT[o]||"c-rpt"}">${esc(o)}</span>`;
+
+Promise.all(["deals","events","results","meta"].map(n=>fetch("data/"+n+".json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(n+" "+r.status);return r.json();})))
+.then(([D,E,R,M])=>render(D,E,R,M)).catch(e=>{const x=$("#err");x.hidden=false;x.innerHTML="<b>데이터를 불러오지 못했습니다.</b> "+esc(e.message);});
+
+function render(D,E,R,M){
+  R.sort((a,b)=>evStart(b.date)<evStart(a.date)?-1:1);
+  const U=M.updated;$("#upd").textContent=U;
+  const agg=a=>a.map(x=>`<dt>${esc(x.k)}</dt><dd>${esc(x.v)} ${CHK[x.chk]||""} <span class="srcs">${srcl(x.src)}</span></dd>`).join("");
+  $("#agg").innerHTML=agg(M.aggregates);
+  $("#agg-kr").innerHTML=agg(M.aggregates.filter(x=>/국내/.test(x.k)));
+  /* NOW */
+  const from=addDays(U,-30);
+  const rec=D.filter(d=>d.date.length===10&&d.date>=from&&d.date<=U).sort((a,b)=>(b.total||0)-(a.total||0));
+  $("#t-recent").innerHTML=rec.map(d=>`<tr><td class="n">${d.date.slice(5)}</td><td><b>${esc(d.buyer)}</b></td><td>${esc(d.target)}</td><td>${esc(d.type)}</td><td class="n">${money(d.total)}</td><td>${CHK[d.chk]||""}</td></tr>`).join("")||'<tr><td colspan="6">해당 기간 딜 없음</td></tr>';
+  const to=addDays(U,45);
+  const soon=E.filter(e=>{const s=evStart(e.date);return s>U&&s<=to;});
+  $("#t-soon").innerHTML=soon.map(e=>`<tr><td class="n">${esc(e.date)}</td><td>${esc(e.kind)}</td><td><b>${esc(e.company)}</b></td><td>${esc(e.drug||e.detail)}${e.indication?" · "+esc(e.indication):""}</td><td>${CHK[e.chk]||""}</td></tr>`).join("")||'<tr><td colspan="5">해당 기간 일정 없음</td></tr>';
+  const rrow=r=>`<tr><td class="n">${esc(r.date)}</td><td><b>${esc(r.company)}</b></td><td>${esc(r.drug)} · ${esc(r.trial)}</td><td>${esc(r.indication)}</td><td>${outc(r.outcome)}</td><td>${esc(r.detail)}</td><td>${CHK[r.chk]||""}</td></tr>`;
+  $("#t-rnow").innerHTML=R.slice(0,6).map(rrow).join("");
+  /* DEALS charts */
+  const months=[...new Set(D.map(d=>d.date.slice(0,7)))].sort();
+  const sumBy=(arr,key)=>months.map(m=>arr.filter(d=>d.date.slice(0,7)===m).reduce((a,d)=>a+(d.total||0),0));
+  cols($("#ch-month"),months.map(m=>+m.slice(5)+"월"),[{name:"M&A",color:"var(--s1)",data:sumBy(D.filter(d=>d.type==="M&A"))},{name:"라이선스",color:"var(--s4)",data:sumBy(D.filter(d=>d.type!=="M&A"))}],v=>Math.round(v/100).toLocaleString());
+  const grp=(arr,k)=>{const m={};arr.forEach(d=>{const g=d[k];(m[g]=m[g]||{n:0,t:0});m[g].n++;m[g].t+=d.total||0;});return Object.entries(m);};
+  hbar($("#hb-area"),grp(D,"area").sort((a,b)=>b[1].t-a[1].t).map(([g,v])=>[g,v.t,"var(--s1)",`${Math.round(v.t/100).toLocaleString()}억$ (${v.n})`]));
+  hbar($("#hb-buyer"),grp(D,"buyer").filter(([,v])=>v.n>=2).sort((a,b)=>b[1].n-a[1].n||b[1].t-a[1].t).map(([g,v])=>[g,v.n,"var(--s2)",`${v.n}건 · ${Math.round(v.t/100).toLocaleString()}억$`]));
+  const up=D.filter(d=>d.type!=="M&A"&&d.upfront&&d.total).sort((a,b)=>b.total-a.total).slice(0,15);
+  hbar($("#hb-up"),up.map(d=>[`${esc(d.buyer)} ← ${esc(d.target)}`,d.upfront/d.total*100,"var(--s4)",`${(d.upfront/d.total*100).toFixed(1)}% (${money(d.upfront)}/${money(d.total)})`]),{max:100});
+  /* DEALS table */
+  let st={type:"전체",reg:"전체",area:"전체",q:"",s:"date",dir:-1,lim:30};
+  const areas=["전체",...[...new Set(D.map(d=>d.area))].sort()];
+  filt($("#f-type"),["전체","M&A","라이선스"],"전체",k=>{st.type=k;st.lim=30;draw();});
+  filt($("#f-reg"),["전체","글로벌","중국→","한국→"],"전체",k=>{st.reg=k;st.lim=30;draw();});
+  filt($("#f-area"),areas,"전체",k=>{st.area=k;st.lim=30;draw();});
+  $("#q").addEventListener("input",e=>{st.q=e.target.value.trim().toLowerCase();st.lim=30;draw();});
+  document.querySelectorAll("th[data-s]").forEach(th=>{th.tabIndex=0;th.style.cursor="pointer";const go=()=>{const k=th.dataset.s;st.dir=st.s===k?-st.dir:-1;st.s=k;draw();};th.addEventListener("click",go);th.addEventListener("keydown",e=>{if(e.key==="Enter")go();});});
+  function draw(){let a=D.filter(d=>(st.type==="전체"||d.type===st.type)&&(st.reg==="전체"||d.region===st.reg)&&(st.area==="전체"||d.area===st.area)&&(!st.q||(d.buyer+d.target+d.asset).toLowerCase().includes(st.q)));
+    a.sort((x,y)=>{const A=x[st.s],B=y[st.s];if(A==null)return 1;if(B==null)return -1;return (A>B?1:A<B?-1:0)*st.dir;});
+    $("#cnt").textContent=`${a.length}건 · 공개 총액 합계 ${Math.round(a.reduce((s,d)=>s+(d.total||0),0)/100).toLocaleString()}억$`;
+    document.querySelectorAll("th[data-s]").forEach(th=>th.setAttribute("aria-sort",th.dataset.s===st.s?(st.dir<0?"descending":"ascending"):"none"));
+    $("#more").hidden=a.length<=st.lim;$("#more").textContent=`나머지 ${a.length-st.lim}건 더 보기`;
+    $("#t-deals").innerHTML=a.slice(0,st.lim).map(d=>`<tr><td class="n">${esc(d.date)}</td><td><b>${esc(d.buyer)}</b></td><td>${esc(d.target)}</td><td class="nw">${esc(d.type)}<div class="nt">${esc(d.region)}</div></td><td>${esc(d.asset)}</td><td class="nw">${esc(d.area)}</td><td>${esc(d.stage)}</td><td class="n">${money(d.upfront)}</td><td class="n"><b>${money(d.total)}</b></td><td>${esc(d.status)}</td><td class="cv">${cv(d)}</td></tr>`).join("");}
+  $("#more").addEventListener("click",()=>{st.lim=1e4;draw();});
+  draw();
+  /* CALENDAR */
+  const evm=[...new Set(E.map(e=>evStart(e.date).slice(0,7)))].sort();
+  const kinds=[["PDUFA","var(--s1)"],["데이터 발표","var(--s4)"],["학회","var(--s2)"]];
+  cols($("#ch-ev"),evm.map(m=>m.slice(2,4)+"."+m.slice(5)),kinds.map(([k,c])=>({name:k,color:c,data:evm.map(m=>E.filter(e=>e.kind===k&&evStart(e.date).slice(0,7)===m).length)})),v=>v);
+  let ek="전체";filt($("#f-ev"),["전체","PDUFA","데이터 발표","학회"],"전체",k=>{ek=k;cal();});
+  function cal(){const a=E.filter(e=>ek==="전체"||e.kind===ek);
+    $("#cal").innerHTML=evm.map(m=>{const g=a.filter(e=>evStart(e.date).slice(0,7)===m);if(!g.length)return"";
+      return `<h3 class="mh">${m.slice(0,4)}년 ${+m.slice(5)}월 <span class="cap">${g.length}건</span></h3><div class="scroll"><table><thead><tr><th>날짜</th><th>구분</th><th>회사·행사</th><th>약물</th><th>적응증</th><th>비고</th><th>검증·출처</th></tr></thead><tbody>${g.map(e=>`<tr><td class="n">${esc(e.date)}</td><td><span class="kd k-${e.kind==="PDUFA"?"p":e.kind==="학회"?"c":"d"}">${esc(e.kind)}</span></td><td><b>${esc(e.company)}</b></td><td>${esc(e.drug)}</td><td>${esc(e.indication)}</td><td>${esc(e.detail)}</td><td class="cv">${cv(e)}</td></tr>`).join("")}</tbody></table></div>`;}).join("");}
+  cal();
+  /* RESULTS */
+  let rk="전체";filt($("#f-res"),["전체","충족","미충족","혼재"],"전체",k=>{rk=k;res();});
+  function res(){$("#t-res").innerHTML=R.filter(r=>rk==="전체"||r.outcome===rk).map(r=>`<tr><td class="n">${esc(r.date)}</td><td><b>${esc(r.company)}</b></td><td>${esc(r.drug)}</td><td>${esc(r.trial)}</td><td>${esc(r.indication)}</td><td>${esc(r.phase)}</td><td>${outc(r.outcome)}</td><td>${esc(r.detail)}</td><td class="cv">${cv(r)}</td></tr>`).join("");}
+  res();
+  /* KOREA */
+  const K=D.filter(d=>d.region==="한국→");
+  hbar($("#hb-kr"),grp(K.filter(d=>d.total),"target").sort((a,b)=>b[1].t-a[1].t).map(([g,v])=>[g,v.t,"var(--s1)",`${(v.t/100).toFixed(1)}억$ (${v.n})`]));
+  hbar($("#hb-krup"),K.filter(d=>d.upfront&&d.total).sort((a,b)=>b.upfront/b.total-a.upfront/a.total).map(d=>[`${esc(d.target)} → ${esc(d.buyer)}`,d.upfront/d.total*100,"var(--s4)",`${(d.upfront/d.total*100).toFixed(1)}%`]),{max:20});
+  $("#t-kr").innerHTML=K.slice().sort((a,b)=>a.date<b.date?-1:1).map(d=>`<tr><td class="n">${esc(d.date)}</td><td><b>${esc(d.target)}</b></td><td>${esc(d.buyer)}</td><td>${esc(d.asset)}</td><td>${esc(d.area)}</td><td class="n">${money(d.upfront)}</td><td class="n"><b>${money(d.total)}</b></td><td>${esc(d.note)}</td><td class="cv">${CHK[d.chk]} <span class="srcs">${srcl(d.src)}</span></td></tr>`).join("");
+  /* LOG */
+  const all=[...D,...E,...R];const cc=k=>all.filter(x=>x.chk===k).length;
+  hbar($("#hb-chk"),[["✓2+",cc("v2"),"var(--good)"],["1차",cc("v1"),"var(--accent)"],["주의",cc("warn"),"var(--warn)"]].map(r=>[r[0],r[1],r[2],`${r[1]}건 (${(r[1]/all.length*100).toFixed(0)}%)`]));
+  $("#notes").innerHTML=M.notes.map(n=>`<li>${esc(n)}</li>`).join("");
+  const W=[...D.filter(d=>d.chk==="warn").map(d=>[`${d.buyer} – ${d.target}`,d.note,d.src]),...M.aggregates.filter(a=>a.chk==="warn").map(a=>[a.k,a.v,a.src])];
+  $("#t-warn").innerHTML=W.map(w=>`<tr><td><b>${esc(w[0])}</b></td><td>${esc(w[1])}</td><td class="cv"><span class="srcs">${srcl(w[2])}</span></td></tr>`).join("");
+  $("#t-log").innerHTML=M.log.slice().sort((a,b)=>a.date<b.date?1:-1).map(l=>`<tr><td class="n">${esc(l.date)}</td><td>${esc(l.type)}</td><td>${esc(l.text)}</td></tr>`).join("");
+}
+/* routing */
+const views=[...document.querySelectorAll(".view")];
+function route(){let h=(location.hash||"#now").slice(1);if(!views.some(v=>v.dataset.view===h))h="now";
+  views.forEach(v=>v.hidden=v.dataset.view!==h);
+  document.querySelectorAll("#tabs a").forEach(a=>a.setAttribute("aria-current",a.getAttribute("href")==="#"+h?"page":"false"));}
+window.addEventListener("hashchange",()=>{route();window.scrollTo({top:0})});route();
+})();
+
+</script>
+</body></html>
