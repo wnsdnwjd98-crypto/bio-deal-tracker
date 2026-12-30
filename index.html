@@ -136,6 +136,15 @@ th[aria-sort="ascending"]::after{content:" ↑";color:var(--accent)}
 .k-p{background:var(--accent-soft);color:var(--accent)}.k-d{background:var(--warn-soft);color:var(--warn)}.k-c{background:var(--good-soft);color:var(--good)}
 .kv dd{overflow-wrap:anywhere}
 td.nw{white-space:nowrap}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+.dv{display:grid;gap:3px}
+.dv-r{all:unset;display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:12.5px;cursor:pointer;padding:1px 0;border-radius:3px}
+.dv-r:hover,.dv-r:focus-visible{background:var(--panel2);outline:none}
+.dv-l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dv-t{position:relative;height:10px;background:linear-gradient(var(--line),var(--line)) center/1px 100% no-repeat}
+.dv-b{position:absolute;top:0;bottom:0;border-radius:2px}.dv-b.p{background:var(--good)}.dv-b.n{background:var(--bad)}
+.dv-v{font-family:var(--mono);font-size:12px;text-align:right}
+tr.rowsel{cursor:pointer}tr.rowsel:hover td{background:var(--panel2)}
 .desc{margin:0 0 12px;font-size:12.8px;line-height:1.6;color:var(--ink2);background:var(--panel2);border-radius:4px;padding:8px 12px}
 .desc b{display:inline-block;font-size:11px;font-family:var(--mono);color:var(--accent);margin-right:8px;letter-spacing:.04em}
 @media (max-width:600px){.hb-r{grid-template-columns:minmax(0,1fr) auto}.hb-t{grid-column:1/-1;order:3}.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
@@ -153,6 +162,7 @@ td.nw{white-space:nowrap}
   <a href="#calendar">임상·규제 캘린더</a>
   <a href="#results">임상 결과</a>
   <a href="#korea">국내 기술수출</a>
+  <a href="#stocks">주가 반응</a>
   <a href="#log">검증·업데이트 로그</a>
 </div></nav>
 
@@ -275,6 +285,40 @@ td.nw{white-space:nowrap}
   </section>
 </div>
 
+<!-- STOCKS -->
+<div data-view="stocks" class="view" style="display:grid;gap:18px">
+  <div id="st-empty" class="note" hidden></div>
+  <section class="panel">
+    <h2>이벤트 유형별 주가 반응</h2>
+    <p class="desc"><b>도표 설명</b>딜(기술 보유사·피인수사), 임상 결과(충족·미충족·혼재), FDA 결정(승인·CRL) 발표 뒤 해당 회사 주가가 얼마나 움직였는지 유형별로 모은 표입니다. 수익률은 발표일 직전 거래일 종가(D-1) 대비이며, D+1은 발표일 당일 또는 그 이후 첫 거래일 종가입니다. 초과수익은 같은 기간 지수(미국 XBI, 한국 KOSDAQ·KOSPI, 홍콩 항셍, 중국 CSI300, 유럽 STOXX 600) 수익률을 뺀 값입니다. 평균은 극단값 영향을 받으므로 중앙값을 함께 적었습니다. 아직 해당 거래일이 지나지 않은 이벤트는 그 구간 계산에서 빠집니다.</p>
+    <div class="scroll"><table><thead><tr><th>유형</th><th class="n">건수</th><th class="n">D-20→D-1<br>중앙값</th><th class="n">D+1<br>평균 / 중앙값</th><th class="n">D+5<br>중앙값</th><th class="n">D+20<br>평균 / 중앙값</th><th class="n">D+20 초과수익<br>중앙값</th><th class="n">D+60<br>중앙값</th></tr></thead><tbody id="t-stsum"></tbody></table></div>
+  </section>
+  <section class="panel">
+    <h2>D+1 반응 분포</h2>
+    <p class="desc"><b>도표 설명</b>개별 이벤트의 D+1 수익률을 큰 순서로 늘어놓은 막대입니다. 오른쪽(초록)은 상승, 왼쪽(빨강)은 하락입니다. 막대를 누르면 아래 차트에 해당 이벤트의 주가 흐름이 표시됩니다.</p>
+    <div id="hb-d1"></div>
+  </section>
+  <section class="panel">
+    <h2>이벤트 전후 주가 흐름</h2>
+    <p class="desc"><b>도표 설명</b>선택한 이벤트의 D-20~D+60 거래일 주가를 D-1 종가 = 100으로 맞춘 선입니다. 진한 선은 해당 종목, 점선은 비교 지수입니다. 세로선이 발표일(D+1)입니다. 피인수사는 인수 발표 뒤 주가가 인수가 근처에 머물고, 거래가 종료(상장폐지)되면 선이 끝납니다.</p>
+    <div class="filters"><select id="st-sel" aria-label="이벤트 선택" style="font:inherit;font-size:13px;padding:5px 8px;max-width:100%;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg)"></select></div>
+    <div id="st-chart" class="mchart" style="padding-bottom:0"></div>
+    <dl class="kv" id="st-kv"></dl>
+  </section>
+  <section class="panel">
+    <h2>이벤트별 수익률</h2>
+    <p class="desc"><b>도표 설명</b>추적 대상 이벤트 전체입니다. D-20→D-1은 발표 전 20거래일 동안의 움직임입니다. 누적은 D-1 종가 대비 가장 최근 종가입니다. 초과는 D+20 기준 지수 대비 초과수익(%p)입니다. 행을 누르면 위 차트가 바뀝니다. 주가는 Yahoo Finance 일봉 수정종가이며, 매일 08:00(KST) 갱신 때 함께 다시 계산합니다.</p>
+    <div class="filters" id="f-stk"></div>
+    <div class="filters" id="f-stm"></div>
+    <div class="scroll"><table><thead><tr><th>발표일</th><th>회사 · 티커</th><th>유형</th><th>내용</th><th class="n">D-20→D-1</th><th class="n">D+1</th><th class="n">D+5</th><th class="n">D+20</th><th class="n">D+60</th><th class="n">누적</th><th class="n">초과(D+20)</th><th>기준일</th></tr></thead><tbody id="t-st"></tbody></table></div>
+  </section>
+  <section class="panel">
+    <h2>추적 제외 항목</h2>
+    <p class="desc"><b>도표 설명</b>딜·결과 목록에 있지만 주가를 계산하지 못한 항목과 그 이유입니다. 비상장사는 여기에도 나오지 않습니다.</p>
+    <div class="scroll"><table><thead><tr><th>회사</th><th>발표일</th><th>사유</th></tr></thead><tbody id="t-stskip"></tbody></table></div>
+  </section>
+</div>
+
 <!-- LOG -->
 <div data-view="log" class="view" style="display:grid;gap:18px">
   <div class="grid2">
@@ -392,6 +436,50 @@ function render(D,E,R,M){
   const W=[...D.filter(d=>d.chk==="warn").map(d=>[`${d.buyer} – ${d.target}`,d.note,d.src]),...M.aggregates.filter(a=>a.chk==="warn").map(a=>[a.k,a.v,a.src])];
   $("#t-warn").innerHTML=W.map(w=>`<tr><td><b>${esc(w[0])}</b></td><td>${esc(w[1])}</td><td class="cv"><span class="srcs">${srcl(w[2])}</span></td></tr>`).join("");
   $("#t-log").innerHTML=M.log.slice().sort((a,b)=>a.date<b.date?1:-1).map(l=>`<tr><td class="n">${esc(l.date)}</td><td>${esc(l.type)}</td><td>${esc(l.text)}</td></tr>`).join("");
+}
+
+/* STOCKS */
+fetch("data/prices.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(stocks).catch(()=>{const x=$("#st-empty");x.hidden=false;x.innerHTML="<b>주가 데이터 준비 중</b> — 주가 수집이 시작되면 이 탭이 채워집니다.";});
+function stocks(P){
+  const E=P.events||[];
+  const pct=v=>v==null?'<span class="mut">–</span>':`<span class="${v>0?"pos":v<0?"neg":""}">${v>0?"+":""}${v.toFixed(1)}%</span>`;
+  const pp=v=>v==null?'<span class="mut">–</span>':`<span class="${v>0?"pos":v<0?"neg":""}">${v>0?"+":""}${v.toFixed(1)}%p</span>`;
+  const mkt=t=>/\.K[QS]$/.test(t)?"한국":/\.HK$|\.SS$|\.SZ$/.test(t)?"중국·홍콩":/\.(MI|ST|SW|DE)$/.test(t)?"유럽":"미국";
+  const med=a=>{a=a.filter(v=>v!=null).sort((x,y)=>x-y);if(!a.length)return null;const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2;};
+  const avg=a=>{a=a.filter(v=>v!=null);return a.length?a.reduce((s,v)=>s+v,0)/a.length:null;};
+  const order=["딜","충족","미충족","혼재","승인","CRL"];
+  const kinds=order.filter(k=>E.some(e=>e.kind===k));
+  $("#t-stsum").innerHTML=[...kinds,"전체"].map(k=>{const g=E.filter(e=>k==="전체"||e.kind===k);const c=f=>g.map(f);
+    return `<tr${k==="전체"?' style="font-weight:600"':''}><td>${k==="딜"?"딜(보유·피인수사)":k}</td><td class="n">${g.length}</td><td class="n">${pct(med(c(e=>e.r["-20"])))}</td><td class="n">${pct(avg(c(e=>e.r["1"])))} / ${pct(med(c(e=>e.r["1"])))}</td><td class="n">${pct(med(c(e=>e.r["5"])))}</td><td class="n">${pct(avg(c(e=>e.r["20"])))} / ${pct(med(c(e=>e.r["20"])))}</td><td class="n">${pp(med(c(e=>e.ex["20"])))}</td><td class="n">${pct(med(c(e=>e.r["60"])))}</td></tr>`;}).join("");
+  // D+1 diverging bars
+  const d1=E.filter(e=>e.r["1"]!=null).sort((a,b)=>b.r["1"]-a.r["1"]);const mx=Math.max(1,...d1.map(e=>Math.abs(e.r["1"])));
+  $("#hb-d1").innerHTML='<div class="dv">'+d1.map(e=>{const v=e.r["1"],w=(Math.abs(v)/mx*50).toFixed(1);
+    return `<button type="button" class="dv-r" data-id="${e.id}"><span class="dv-l">${esc(e.company)} <span class="mut">${esc(e.kind)} · ${e.date.slice(5)}</span></span><span class="dv-t"><span class="dv-b ${v<0?"n":"p"}" style="${v<0?`right:50%;width:${w}%`:`left:50%;width:${w}%`}"></span></span><span class="dv-v">${pct(v)}</span></button>`;}).join("")+'</div>';
+  $("#hb-d1").querySelectorAll(".dv-r").forEach(b=>b.addEventListener("click",()=>{sel.value=b.dataset.id;chart();sel.scrollIntoView({behavior:"smooth",block:"center"});}));
+  // selector + chart
+  const sel=$("#st-sel");sel.innerHTML=E.map(e=>`<option value="${e.id}">${e.date} · ${esc(e.company)} (${esc(e.ticker)}) · ${esc(e.kind)}</option>`).join("");
+  sel.addEventListener("change",chart);
+  function chart(){const e=E.find(x=>x.id===sel.value);if(!e)return;
+    const W=760,H=260,pl=44,pr=14,pt=12,pb=28;const all=[...e.ser,...e.bser].map(p=>p[1]);let lo=Math.min(100,...all),hi=Math.max(100,...all);const pad=(hi-lo)*.08||5;lo-=pad;hi+=pad;
+    const X=k=>pl+(k+20)/80*(W-pl-pr),Y=v=>pt+(hi-v)/(hi-lo)*(H-pt-pb);
+    const path=s=>s.map((p,i)=>(i?"L":"M")+X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1)).join("");
+    const step=(hi-lo)>80?20:(hi-lo)>30?10:5;let ticks="";for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)ticks+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pl-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--muted)">${v}</text>`;
+    let xt="";[-20,-10,1,10,20,40,60].forEach(k=>xt+=`<text x="${X(k)}" y="${H-8}" text-anchor="middle" font-size="11" fill="var(--muted)">D${k>0?"+":""}${k}</text>`);
+    $("#st-chart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="min-width:520px;max-width:860px;display:block" role="img" aria-label="${esc(e.company)} 이벤트 전후 주가">${ticks}${xt}
+      <line x1="${X(1)}" x2="${X(1)}" y1="${pt}" y2="${H-pb}" stroke="var(--accent)" stroke-dasharray="2 3"/>
+      <line x1="${pl}" x2="${W-pr}" y1="${Y(100)}" y2="${Y(100)}" stroke="var(--fg)" stroke-width=".8"/>
+      <path d="${path(e.bser)}" fill="none" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <path d="${path(e.ser)}" fill="none" stroke="var(--s1)" stroke-width="2"/></svg>
+      <div class="legend"><span><i class="sw" style="background:var(--s1)"></i>${esc(e.company)} (${esc(e.ticker)})</span><span><i class="sw" style="background:var(--muted)"></i>${esc(e.bench)}</span></div>`;
+    $("#st-kv").innerHTML=`<dt>이벤트</dt><dd>${esc(e.kind)} · ${esc(e.desc)}${e.total?` · 총액 ${(e.total/100).toLocaleString("ko-KR",{maximumFractionDigits:1})}억$`:""}</dd><dt>기준(D-1)</dt><dd class="mono">${e.base_date} 종가 · 통화 ${esc(e.currency)}</dd><dt>D+1 / D+20 / 누적</dt><dd>${pct(e.r["1"])} / ${pct(e.r["20"])} / ${pct(e.r.cur)} <span class="mut">(최근 ${e.last})</span></dd><dt>Yahoo 종목명</dt><dd>${esc(e.yname)}</dd>`;}
+  // table
+  let fk="전체",fm="전체";
+  filt($("#f-stk"),["전체",...kinds],"전체",k=>{fk=k;tb();});
+  filt($("#f-stm"),["전체","미국","유럽","중국·홍콩","한국"],"전체",k=>{fm=k;tb();});
+  function tb(){$("#t-st").innerHTML=E.filter(e=>(fk==="전체"||e.kind===fk)&&(fm==="전체"||mkt(e.ticker)===fm)).map(e=>`<tr class="rowsel" data-id="${e.id}" tabindex="0"><td class="n">${e.date}</td><td><b>${esc(e.company)}</b><div class="nt mono">${esc(e.ticker)}</div></td><td class="nw">${esc(e.kind)}</td><td>${esc(e.desc)}</td><td class="n">${pct(e.r["-20"])}</td><td class="n">${pct(e.r["1"])}</td><td class="n">${pct(e.r["5"])}</td><td class="n">${pct(e.r["20"])}</td><td class="n">${pct(e.r["60"])}</td><td class="n">${pct(e.r.cur)}</td><td class="n">${pp(e.ex["20"])}</td><td class="n">${e.base_date}</td></tr>`).join("")||'<tr><td colspan="12">해당 항목 없음</td></tr>';
+    $("#t-st").querySelectorAll("tr[data-id]").forEach(r=>{const go=()=>{sel.value=r.dataset.id;chart();sel.scrollIntoView({behavior:"smooth",block:"center"});};r.addEventListener("click",go);r.addEventListener("keydown",ev=>{if(ev.key==="Enter")go();});});}
+  tb();if(E.length)chart();
+  $("#t-stskip").innerHTML=(P.skipped||[]).map(s=>`<tr><td>${esc(s.company)}</td><td class="n">${esc(s.date)}</td><td>${esc(s.why)}</td></tr>`).join("")||'<tr><td colspan="3">없음</td></tr>';
 }
 /* routing */
 const views=[...document.querySelectorAll(".view")];

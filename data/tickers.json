@@ -1,0 +1,390 @@
+{
+"Apellis Pharmaceuticals": {
+"ticker": "APLS",
+"bench": "XBI"
+},
+"Apogee Therapeutics": {
+"ticker": "APGE",
+"bench": "XBI"
+},
+"Arcellx": {
+"ticker": "ACLX",
+"bench": "XBI"
+},
+"AtaiBeckley": {
+"ticker": "ATAI",
+"bench": "XBI"
+},
+"Catalyst Pharmaceuticals": {
+"ticker": "CPRX",
+"bench": "XBI"
+},
+"Centessa Pharmaceuticals": {
+"ticker": "CNTA",
+"bench": "XBI"
+},
+"Crinetics Pharmaceuticals": {
+"ticker": "CRNX",
+"bench": "XBI"
+},
+"Day One Biopharmaceuticals": {
+"ticker": "DAWN",
+"bench": "XBI"
+},
+"Esperion Therapeutics": {
+"ticker": "ESPR",
+"bench": "XBI"
+},
+"Forte Biosciences": {
+"ticker": "FBRX",
+"bench": "XBI"
+},
+"Insmed": {
+"ticker": "INSM",
+"bench": "XBI"
+},
+"KalVista Pharmaceuticals": {
+"ticker": "KALV",
+"bench": "XBI"
+},
+"Nuvalent": {
+"ticker": "NUVL",
+"bench": "XBI"
+},
+"Organon": {
+"ticker": "OGN",
+"bench": "XBI"
+},
+"Pacira BioSciences": {
+"ticker": "PCRX",
+"bench": "XBI"
+},
+"RAPT Therapeutics": {
+"ticker": "RAPT",
+"bench": "XBI"
+},
+"Rhythm Pharmaceuticals": {
+"ticker": "RYTM",
+"bench": "XBI"
+},
+"Soleno Therapeutics": {
+"ticker": "SLNO",
+"bench": "XBI"
+},
+"Terns Pharmaceuticals": {
+"ticker": "TERN",
+"bench": "XBI"
+},
+"Ventyx Biosciences": {
+"ticker": "VTYX",
+"bench": "XBI"
+},
+"Silence Therapeutics": {
+"ticker": "SLN",
+"bench": "XBI"
+},
+"HUTCHMED": {
+"ticker": "HCM",
+"bench": "XBI"
+},
+"Recordati": {
+"ticker": "REC.MI",
+"bench": "^STOXX"
+},
+"Edgewise(근이영양증 사업)": {
+"ticker": "EWTX",
+"bench": "XBI"
+},
+"Alphamab": {
+"ticker": "9966.HK",
+"bench": "^HSI"
+},
+"Antengene": {
+"ticker": "6996.HK",
+"bench": "^HSI"
+},
+"CSPC": {
+"ticker": "1093.HK",
+"bench": "^HSI"
+},
+"Dizal": {
+"ticker": "688192.SS",
+"bench": "000300.SS"
+},
+"Everest Medicines": {
+"ticker": "1952.HK",
+"bench": "^HSI"
+},
+"Haisco": {
+"ticker": "002653.SZ",
+"bench": "000300.SS"
+},
+"Hansoh": {
+"ticker": "3692.HK",
+"bench": "^HSI"
+},
+"Harbour BioMed": {
+"ticker": "2142.HK",
+"bench": "^HSI"
+},
+"Hengrui": {
+"ticker": "600276.SS",
+"bench": "000300.SS"
+},
+"InnoCare": {
+"ticker": "9969.HK",
+"bench": "^HSI"
+},
+"Innovent": {
+"ticker": "1801.HK",
+"bench": "^HSI"
+},
+"RemeGen": {
+"ticker": "9995.HK",
+"bench": "^HSI"
+},
+"Simcere": {
+"ticker": "2096.HK",
+"bench": "^HSI"
+},
+"Sino Biopharm(CTTQ)": {
+"ticker": "1177.HK",
+"bench": "^HSI"
+},
+"Abbisko": {
+"ticker": "2256.HK",
+"bench": "^HSI"
+},
+"알테오젠": {
+"ticker": "196170.KQ",
+"bench": "^KQ11"
+},
+"한미약품": {
+"ticker": "128940.KS",
+"bench": "^KS11"
+},
+"한미약품·GC녹십자": {
+"ticker": "128940.KS",
+"bench": "^KS11"
+},
+"오스코텍": {
+"ticker": "039200.KQ",
+"bench": "^KQ11"
+},
+"올릭스": {
+"ticker": "226950.KQ",
+"bench": "^KQ11"
+},
+"네오이뮨텍": {
+"ticker": "950220.KQ",
+"bench": "^KQ11"
+},
+"큐라클·맵틱스": {
+"ticker": "365270.KQ",
+"bench": "^KQ11"
+},
+"HK이노엔": {
+"ticker": "195940.KQ",
+"bench": "^KQ11"
+},
+"앱티스(동아에스티)": {
+"ticker": "170900.KS",
+"bench": "^KS11"
+},
+"지투지바이오": {
+"ticker": "456160.KQ",
+"bench": "^KQ11"
+},
+"AstraZeneca": {
+"ticker": "AZN",
+"bench": "XBI"
+},
+"Atea": {
+"ticker": "AVIR",
+"bench": "XBI"
+},
+"Biogen": {
+"ticker": "BIIB",
+"bench": "XBI"
+},
+"BridgeBio": {
+"ticker": "BBIO",
+"bench": "XBI"
+},
+"Camurus": {
+"ticker": "CAMX.ST",
+"bench": "^STOXX"
+},
+"Gilead/Kite": {
+"ticker": "GILD",
+"bench": "XBI"
+},
+"Hansa Biopharma": {
+"ticker": "HNSA.ST",
+"bench": "^STOXX"
+},
+"Incyte": {
+"ticker": "INCY",
+"bench": "XBI"
+},
+"Johnson & Johnson": {
+"ticker": "JNJ",
+"bench": "XBI"
+},
+"Mineralys": {
+"ticker": "MLYS",
+"bench": "XBI"
+},
+"Novartis": {
+"ticker": "NVS",
+"bench": "XBI"
+},
+"Praxis Precision Medicines": {
+"ticker": "PRAX",
+"bench": "XBI"
+},
+"Praxis": {
+"ticker": "PRAX",
+"bench": "XBI"
+},
+"Regeneron": {
+"ticker": "REGN",
+"bench": "XBI"
+},
+"Roche": {
+"ticker": "ROG.SW",
+"bench": "^STOXX"
+},
+"Cogent": {
+"ticker": "COGT",
+"bench": "XBI"
+},
+"Dyne": {
+"ticker": "DYN",
+"bench": "XBI"
+},
+"Pharming": {
+"ticker": "PHAR",
+"bench": "XBI"
+},
+"Agios": {
+"ticker": "AGIO",
+"bench": "XBI"
+},
+"Gilead": {
+"ticker": "GILD",
+"bench": "XBI"
+},
+"Verastem": {
+"ticker": "VSTM",
+"bench": "XBI"
+},
+"Cullinan": {
+"ticker": "CGEM",
+"bench": "XBI"
+},
+"BioMarin": {
+"ticker": "BMRN",
+"bench": "XBI"
+},
+"Vertex": {
+"ticker": "VRTX",
+"bench": "XBI"
+},
+"Sarepta": {
+"ticker": "SRPT",
+"bench": "XBI"
+},
+"Palvella": {
+"ticker": "PVLA",
+"bench": "XBI"
+},
+"argenx": {
+"ticker": "ARGX",
+"bench": "XBI"
+},
+"Exelixis": {
+"ticker": "EXEL",
+"bench": "XBI"
+},
+"Intellia": {
+"ticker": "NTLA",
+"bench": "XBI"
+},
+"BMS": {
+"ticker": "BMY",
+"bench": "XBI"
+},
+"Aquestive": {
+"ticker": "AQST",
+"bench": "XBI"
+},
+"Corcept": {
+"ticker": "CORT",
+"bench": "XBI"
+},
+"Merck & Co": {
+"ticker": "MRK",
+"bench": "XBI"
+},
+"Unicycive": {
+"ticker": "UNCY",
+"bench": "XBI"
+},
+"Atara": {
+"ticker": "ATRA",
+"bench": "XBI"
+},
+"Harmony": {
+"ticker": "HRMY",
+"bench": "XBI"
+},
+"Inhibrx": {
+"ticker": "INBX",
+"bench": "XBI"
+},
+"Pharvaris": {
+"ticker": "PHVS",
+"bench": "XBI"
+},
+"Immunome": {
+"ticker": "IMNM",
+"bench": "XBI"
+},
+"Eli Lilly": {
+"ticker": "LLY",
+"bench": "XBI"
+},
+"Pfizer": {
+"ticker": "PFE",
+"bench": "XBI"
+},
+"Amgen": {
+"ticker": "AMGN",
+"bench": "XBI"
+},
+"Sanofi": {
+"ticker": "SNY",
+"bench": "XBI"
+},
+"GSK": {
+"ticker": "GSK",
+"bench": "XBI"
+},
+"AbbVie": {
+"ticker": "ABBV",
+"bench": "XBI"
+},
+"Bayer": {
+"ticker": "BAYN.DE",
+"bench": "^STOXX"
+},
+"Novo Nordisk": {
+"ticker": "NVO",
+"bench": "XBI"
+},
+"Bristol Myers Squibb": {
+"ticker": "BMY",
+"bench": "XBI"
+}
+}
